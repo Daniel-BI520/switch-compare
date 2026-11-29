@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "summary": {
+    "新增": 1,
+    "参数更新": 4,
+    "下架": 0,
+    "URL修复": 0
+  },
+  "added": ["S5130S-28S8T8X-EI-G-V2"],
+  "param_updates": [
+    "CloudEngine S5731-S24T4X: 交换容量 1.36Tbps/13.6Tbps→128Gbps/672Gbps, 包转发率 280Mpps→96Mpps",
+    "CloudEngine S5731-S48T4X: 交换容量 1.36Tbps/13.6Tbps→176Gbps/672Gbps, 包转发率 560Mpps→125Mpps",
+    "CloudEngine S5731-S24P4X: 交换容量 1.36Tbps/13.6Tbps→128Gbps/672Gbps, 包转发率 280Mpps→96Mpps",
+    "CloudEngine S5731-S48P4X: 交换容量 1.36Tbps/13.6Tbps→176Gbps/672Gbps, 包转发率 560Mpps→125Mpps"
+  ],
+  "url_fix": [],
+  "notes": [
+    "华为CloudEngine S5731-S系列: 中文官网技术规格表仅单列S32ST4X(600Mpps/1.36T)与S48S4X(600Mpps); S24T4X/S48T4X/S24P4X/S48P4X官网多语言站规格表明确为: S24T4X=96Mpps/128-672Gbit/s, S48T4X=125Mpps/176-672Gbit/s, S24P4X=96Mpps/128-672Gbit/s, S48P4X=125Mpps/176-672Gbit/s(device/system). 线速验算吻合(24T4X≈95Mpps, 48T4X≈131Mpps), 原库值280/560Mpps明显超线速, 判定为错误数据一并修正",
+    "新增1款H3C S5130S-28S8T8X-EI-G-V2(官网CN规格明确 1.36Tbps/13.6Tbps+462Mpps/770Mpps, 28个SFP光口含8GE Combo+8个万兆), 发布≤12个月标'新'",
+    "17款热门型号(华为6+H3C 11)核心参数(交换容量+包转发率)全部与官网CN一致: CE8855-32CQ4BQ/S6730-H24X6C-V2/CE6881E-48S6CQ/CE6881-48S6CQ/S5735-S48T4XEZ-V2/S5735-L24P4S-A-V2; S10506X/S7506X-G/S5560S-28F-EI/S5590-28S8XC-HI/S5590-48T4XC-EI/S6520X-54HC-EI/S6530X-48X8C/S6530X-48Y8C/S6850-56HF/S5130S-28P-PWR-EI/S5130S-48UN6X-EI-G-V2",
+    "锐捷抽查一致: RG-N18018-X(3615T/10844T+921600Mpps)/N18010-X(1807T/5422T+460800Mpps)/N18006-X(903T/2709T+230400Mpps, 官网最新产品页2026更新)/RG-S7808C-V2(86.4T/336T+57600Mpps)",
+    "H3C S5130S-EI-G-V2系列官网新确认型号: 28S8T8X(本轮入库)/28T8X/28P8X/48U6X/28U4S8X待后续观察, 官网规格表仅部分型号列明整机交换容量",
+    "H3C S5130系列2026-10-16停止服务公告涉及型号(S5130-52S-PWR-EI等)均不在库中, 无需下架处理"
+  ]
+}
