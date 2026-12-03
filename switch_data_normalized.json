@@ -2587,9 +2587,9 @@
       "series": "CloudEngine S6730-S-V2系列",
       "model": "S6730-S48X6Q-V2",
       "tier": "汇聚",
-      "switching_capacity": "2.16Tbps/2.4Tbps",
-      "forwarding_rate": "490Mpps",
-      "ports": "48个1/10GE SFP+端口，6个40/100GE QSFP28端口",
+      "switching_capacity": "4.8Tbps/48Tbps",
+      "forwarding_rate": "2000Mpps",
+      "ports": "48个万兆SFP+，6个40/100GE QSFP28",
       "poe_support": "不支持",
       "expansion_slots": "无",
       "power_redundancy": "双可插拔电源模块，1+1电源备份",
@@ -6021,7 +6021,8 @@
       "power_redundancy": "1+1",
       "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6530X/",
       "is_hot": false,
-      "is_new": false
+      "is_new": false,
+      "status": "已停产"
     },
     {
       "vendor": "H3C",
@@ -9205,5 +9206,5 @@
       "status": "在售"
     }
   ],
-  "update_time": "2026-12-02"
+  "update_time": "2026-12-04"
 }
