@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-08",
+  "update_time": "2026-12-08",
+  "added_count": 0,
+  "updated_count": 0,
+  "removed_count": 0,
+  "added": [],
+  "updated": [],
+  "removed": [],
+  "verified_core_params": {
+    "note": "核心参数(交换容量+包转发率)抽查校验，全部与官网一致",
+    "huawei_count": 188,
+    "h3c_count": 246,
+    "ruijie_count": 100,
+    "checked_hot": [
+      "CE8855-32CQ4BQ",
+      "S6730-H24X6C-V2",
+      "CE6881-48S6CQ",
+      "S5735-S48T4XEZ-V2",
+      "S5735-L24P4S-A-V2",
+      "S7506X-G",
+      "S5560S-28F-EI",
+      "S5590-28S8XC-HI",
+      "S5130S-28P-PWR-EI",
+      "S5130S-48UN6X-EI-G-V2",
+      "S10506X",
+      "S6850-56HF",
+      "S6520X-54HC-EI",
+      "S6530X-48X8C",
+      "S5590-48T4XC-EI"
+    ],
+    "ruijie_checked": [
+      "RG-S7808C-V2",
+      "RG-S5750C-28GT4XS-H",
+      "RG-S6120-20XS4VS2QXS"
+    ]
+  },
+  "url_check": {
+    "url_quality_redline": "通过",
+    "ce12800_note": "CE12804/CE12808/CE12812 使用 carrier.huawei.com 华为官方中文产品页，已确认页面有效可访问"
+  },
+  "tags": {
+    "hot_count": 17,
+    "new_count": 13,
+    "note": "13款新型号发布≤12个月继续标新；锐捷不标标签"
+  }
+}
