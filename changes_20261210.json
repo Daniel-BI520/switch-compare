@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-10",
+  "summary": {
+    "新增": 3,
+    "参数更新": 0,
+    "下架": 0,
+    "停产标记": 0,
+    "URL修复": 0
+  },
+  "added": [
+    {
+      "model": "S10506X-G",
+      "vendor": "H3C",
+      "tier": "核心",
+      "switching_capacity": "1071Tbps/3213Tbps",
+      "forwarding_rate": "345600Mpps",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Core_Switch/S10500/S10500X-G/",
+      "reason": "H3C S10500X-G系列400G园区核心, 中文官网独立产品页存在, 库内缺失补充入库"
+    },
+    {
+      "model": "S10508X-G",
+      "vendor": "H3C",
+      "tier": "核心",
+      "switching_capacity": "1904Tbps/5752Tbps",
+      "forwarding_rate": "460800Mpps",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Core_Switch/S10500/S10500X-G/",
+      "reason": "S10500X-G系列8槽机箱"
+    },
+    {
+      "model": "S10512X-G",
+      "vendor": "H3C",
+      "tier": "核心",
+      "switching_capacity": "2856Tbps/8628Tbps",
+      "forwarding_rate": "921600Mpps",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Core_Switch/S10500/S10500X-G/",
+      "reason": "S10500X-G系列12槽机箱"
+    }
+  ],
+  "param_updates": [],
+  "url_fix": [],
+  "discontinued": [],
+  "verified": [
+    "华为热门6款核心参数与官网一致: CE8855-32CQ4BQ(8T/128T+2400Mpps); S6730-H24X6C-V2(4.8T/48T+1620Mpps); CE6881-48S6CQ(4.8T/96T+2000Mpps, 官网中文规格表确认96T, 第三方76.8T为旧值不采信); CE6881E-48S6CQ; S5735-S48T4XEZ-V2(1.36T/13.6T+327/770Mpps); S5735-L24P4S-A-V2(672G/6.72T+171Mpps)",
+    "H3C热门12款核心参数与官网一致: S10506X(1071/3213T+345600Mpps); S7506X-G(102.4/460.8T+76800Mpps); S6850-56HF(8T/128T+2400Mpps); S6520X-54HC-EI(2.56T/25.6T+1620Mpps); S6530X-48X8C(4.8T/48T+2000Mpps, 官网规格表X8C系列确认); S6530X-48Y8C(8T/80T+3000Mpps); S6530X-24X8C/S6530X-24Y8C; S5560S-28F-EI(1.28T/12.8T+228Mpps); S5590-48T4XC-EI(2.4T/24T+672Mpps); S5130S-28P-PWR-EI(672G/6.72T+126Mpps); S5130S-48UN6X-EI-G-V2(1.36T/13.6T+327/770Mpps)",
+    "锐捷抽查3款与官网一致: RG-S7808C-V2(86.4T/336T+57600Mpps); RG-S5750C-28GT4XS-H(2.56T/25.6T+786/822Mpps, 中文官网产品页确认); RG-S6120-20XS4VS2QXS(2.56T/25.6T+720/1260Mpps)",
+    "疑点排除1: 锐捷英文国际站显示RG-S5750C-28GT4XS-H=216Gbps+162Mpps(国际版不同规格), 中文官网产品页技术参数确认2.56T/25.6T+786/822Mpps, 与库一致",
+    "疑点排除2: H3C S6530X-48X8C 搜索snippet曾解析为8T/80T, 抓取官网S6530X系列页规格表确认X8C系列(24X8C/48X8C)=4.8Tbps/48Tbps+2000Mpps, 与库一致; Y8C系列才为8T/80T",
+    "疑点排除3: 华为CE6881-48S6CQ 第三方(ZOL/政府采购单)显示76.8T/1600Mpps, 抓取华为官网ce6800中文技术规格确认4.8T/96T+2000Mpps, 与库一致",
+    "疑点排除4: 华为S5735-L24P4S-A-V2 英文旧站56G/520G不采信, 中文官网s5735-l-v2规格表672G/6.72T+171Mpps, 与库一致",
+    "新增型号: H3C S10500X-G系列3款(2022-04发布400G园区核心, 有中文官网独立产品页Park_Switches/Core_Switch/S10500/S10500X-G/, 规格1071/3213T+345600Mpps/1904/5752T+460800Mpps/2856/8628T+921600Mpps), 库内缺失补入; 因发布超12个月不标'新'",
+    "不入库说明: 锐捷RG-S6503-48VS8CQ(与库内RG-S6501-48VS8CQ同参数4.8T/96T+2000Mpps, 无独立中文官网产品页, 仅营销平台彩页, 不入库); 华为XH9300/SF9300/UBG及H3C S9828系列等AI智算型号与库定位不同暂不入库",
+    "标签: 热门17款/新型号13款维持不变(S6550X-54H-HI 2026-04发布≤12月继续标新; S5130S-EI-G-V2系列发布≤12月继续标新), 锐捷不标标签",
+    "URL质量: 新增S10500X-G系列URL已抓取验证为H3C中文官网独立产品页200可访问; 现有URL无变更"
+  ]
+}
