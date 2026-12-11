@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-12",
+  "summary": {
+    "新增": 7,
+    "参数更新": 0,
+    "下架": 0,
+    "停产标记": 0,
+    "URL修复": 0
+  },
+  "added": [
+    {
+      "model": "S6526X-28X8C-EI-G",
+      "vendor": "H3C",
+      "tier": "汇聚",
+      "switching_capacity": "4.8Tbps/48Tbps",
+      "forwarding_rate": "1620Mpps",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526X_EI_G/",
+      "reason": "H3C S6526X-EI-G系列(2026-11发布, 国产化Commware V9高端多业务路由交换机, 中文官网独立产品页存在), 库内缺失补充入库; 发布≤12个月标'新'"
+    },
+    {
+      "model": "S6526X-48X8C-EI-G",
+      "vendor": "H3C",
+      "tier": "汇聚",
+      "switching_capacity": "4.8Tbps/48Tbps",
+      "forwarding_rate": "2000Mpps",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526X_EI_G/",
+      "reason": "H3C S6526X-EI-G系列(2026-11发布, 国产化Commware V9高端多业务路由交换机, 中文官网独立产品页存在), 库内缺失补充入库; 发布≤12个月标'新'"
+    },
+    {
+      "model": "S6526X-48Y8C-EI-G",
+      "vendor": "H3C",
+      "tier": "汇聚",
+      "switching_capacity": "8Tbps/80Tbps",
+      "forwarding_rate": "3000Mpps",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526X_EI_G/",
+      "reason": "H3C S6526X-EI-G系列(2026-11发布, 国产化Commware V9高端多业务路由交换机, 中文官网独立产品页存在), 库内缺失补充入库; 发布≤12个月标'新'"
+    },
+    {
+      "model": "S6526X-48X4CC-EI-G",
+      "vendor": "H3C",
+      "tier": "汇聚",
+      "switching_capacity": "4.8Tbps/48Tbps",
+      "forwarding_rate": "2000Mpps",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526X_EI_G/",
+      "reason": "H3C S6526X-EI-G系列(2026-11发布, 国产化Commware V9高端多业务路由交换机, 中文官网独立产品页存在), 库内缺失补充入库; 发布≤12个月标'新'"
+    },
+    {
+      "model": "S6526X-28Y4CC-EI-G",
+      "vendor": "H3C",
+      "tier": "汇聚",
+      "switching_capacity": "8Tbps/80Tbps",
+      "forwarding_rate": "1800Mpps",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526X_EI_G/",
+      "reason": "H3C S6526X-EI-G系列(2026-11发布, 国产化Commware V9高端多业务路由交换机, 中文官网独立产品页存在), 库内缺失补充入库; 发布≤12个月标'新'"
+    },
+    {
+      "model": "S6526X-48Y4CC-EI-G",
+      "vendor": "H3C",
+      "tier": "汇聚",
+      "switching_capacity": "8Tbps/80Tbps",
+      "forwarding_rate": "3000Mpps",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526X_EI_G/",
+      "reason": "H3C S6526X-EI-G系列(2026-11发布, 国产化Commware V9高端多业务路由交换机, 中文官网独立产品页存在), 库内缺失补充入库; 发布≤12个月标'新'"
+    },
+    {
+      "model": "S6526X-24T24XY4CC-EI-G",
+      "vendor": "H3C",
+      "tier": "汇聚",
+      "switching_capacity": "4.8Tbps/48Tbps",
+      "forwarding_rate": "1620Mpps",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526X_EI_G/",
+      "reason": "H3C S6526X-EI-G系列(2026-11发布, 国产化Commware V9高端多业务路由交换机, 中文官网独立产品页存在), 库内缺失补充入库; 发布≤12个月标'新'"
+    }
+  ],
+  "param_updates": [],
+  "url_fix": [],
+  "discontinued": [],
+  "tag_changes": {
+    "new_removed": [
+      "S5130S-24N8XC-EI-G-V2",
+      "S5130S-24UN8XC-EI-G-V2",
+      "S5130S-28P8X-EI-G-V2",
+      "S5130S-28S8T8X-EI-G-V2",
+      "S5130S-28T8X-EI-G-V2",
+      "S5130S-28U4S8X-EI-G-V2",
+      "S5130S-48N4XC-EI-G-V2",
+      "S5130S-48P6X-EI-G-V2",
+      "S5130S-48S6X-EI-G-V2",
+      "S5130S-48T6X-EI-G-V2",
+      "S5130S-48U6X-EI-G-V2",
+      "S5130S-48UN4XC-EI-G-V2"
+    ],
+    "new_added": [
+      "S6526X-28X8C-EI-G",
+      "S6526X-48X8C-EI-G",
+      "S6526X-48Y8C-EI-G",
+      "S6526X-48X4CC-EI-G",
+      "S6526X-28Y4CC-EI-G",
+      "S6526X-48Y4CC-EI-G",
+      "S6526X-24T24XY4CC-EI-G"
+    ],
+    "note": "S5130S-EI-G-V2系列12款硬件描述2025-11-27发布, 至2026-12已超12个月自动去'新'; S6550X-54H-HI(2026-04发布)保留'新'"
+  },
+  "verified": [
+    "H3C S6526X-EI-G系列官网规格表确认: S6526X-28X8C-EI-G(4.8T/48T+1620Mpps); S6526X-48X8C-EI-G(4.8T/48T+2000Mpps); S6526X-48Y8C-EI-G(8T/80T+3000Mpps); S6526X-48X4CC-EI-G(4.8T/48T+2000Mpps); S6526X-28Y4CC-EI-G(8T/80T+1800Mpps); S6526X-48Y4CC-EI-G(8T/80T+3000Mpps); S6526X-24T24XY4CC-EI-G(4.8T/48T+1620Mpps)",
+    "华为热门6款核心参数与官网一致: CE8855-32CQ4BQ(8T/128T+2400Mpps, 官网彩页确认); S6730-H24X6C-V2(4.8/48T+1620Mpps, 官网e.huawei规格表确认); CE6881-48S6CQ(4.8/96T+2000Mpps, ce6800系列页确认); CE6881E-48S6CQ(2.88T+940Mpps, 官网Datasheet确认, 第三方6ict显示4.8T/76.8T为错误不采信); S5735-S48T4XEZ-V2(1.36T/13.6T+327Mpps, 官网彩页确认); S5735-L24P4S-A-V2(672G/6.72T+171Mpps)",
+    "H3C热门核心参数与官网一致: S10500X-G系列3款(1071/3213T+345600/1904/5752T+460800/2856/8628T+921600Mpps, 官网规格页确认); S6530X-48Y8C(8T/80T+3000Mpps, 官网S6530X系列页X8C=4.8T/Y8C=8T确认); S6520X-54HC-EI(2.56T/25.6T+1620Mpps); S6550X-54H-HI(48T+9600Mpps, 官网S6550X_HI系列页确认); S6850-56HF(8T/128T+2400Mpps); S7506X-G(102.4/460.8T+76800Mpps); S10506X(1071/3213T+345600Mpps); S5590-EI全系6款(2.4T/24T+672Mpps, 官网规格表确认); S5130S-28P-PWR-EI(672G/6.72T+126Mpps)",
+    "锐捷抽查一致: RG-S7808C-V2(86.4T/336T+57600Mpps, 官网彩页确认); RG-S5750C-28GT4XS-H(2.56T/25.6T+786/822Mpps); RG-S6120-20XS4VS2QXS(2.56T/25.6T+720/1260Mpps, 中文官网产品页技术参数确认)",
+    "疑点排除1: H3C S5590-48T4XC-EI ZOL第三方显示660Mpps, 抓取H3C官网S5590-EI系列规格表确认全系(28T8XC/48T4XC/28S8XC/48S4XC/28P8XC/48P6XC)交换容量2.4T/24T+包转发率672Mpps, 与库一致",
+    "疑点排除2: 锐捷RG-S6120-20XS4VS2QXS 国际站(日/俄/白俄)显示570Mpps/1260Mpps或678Mpps为国际版规格, 中文官网产品页技术参数2.56Tbps/25.6Tbps+720Mpps/1260Mpps, 与库一致",
+    "疑点排除3: 华为CE6881E-48S6CQ 第三方6ict显示4.8T/76.8T+2000Mpps, 华为官网英文Datasheet及多源确认2.88T+940Mpps, 维持库值",
+    "新增型号: H3C S6526X-EI-G系列7款(2026-11发布, 国产化高端多业务路由交换机, Commware V9平台, 高密10G/25GE+40G/100G上行, 中文官网独立产品页Aggregation_Switch/S6500/S6526X_EI_G/), 库内缺失补入, 发布≤12个月标'新'",
+    "不入库说明: 华为CloudEngine S5755I系列工业交换机(2026-11升级, 工业宽温定位与库企业园区/数据中心定位不同); 锐捷睿易RG-NBS8003(分销产品线, 产品页在ruijiery.com非ruijie.com.cn/cp/红线范围); 华为XH9300/SF9300/UBG及H3C S9828系列(AI智算定位暂不入库)",
+    "标签: 热门17款维持不变; 新型号S5130S-EI-G-V2系列12款硬件描述2025-11-27发布已超12个月去'新', S6550X-54H-HI(2026-04发布)保留'新', 新增S6526X-EI-G系列7款标'新', 现共8款标'新'; 锐捷不标标签",
+    "URL质量: 新增S6526X-EI-G系列URL已抓取验证为H3C中文官网独立产品页200可访问; 现有URL无变更"
+  ]
+}
