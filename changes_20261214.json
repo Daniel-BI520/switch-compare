@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-14",
+  "summary": {
+    "新增": 0,
+    "参数更新": 0,
+    "下架": 0,
+    "停产标记": 0,
+    "URL修复": 0
+  },
+  "added": [],
+  "param_updates": [],
+  "url_fix": [],
+  "discontinued": [],
+  "tag_changes": {
+    "hot_added": [
+      "S6526XE-32X4CC-EI",
+      "S6526XE-32X6CC-HI",
+      "S6526XE-48X4CC-EI",
+      "S6526XE-48X6CC-HI"
+    ],
+    "new_added": [
+      "S6526XE-32X4CC-EI",
+      "S6526XE-32X6CC-HI",
+      "S6526XE-48X4CC-EI",
+      "S6526XE-48X6CC-HI"
+    ],
+    "new_removed": [],
+    "note": "S6526XE系列4款(2026-01~03发布≤12个月)补'新'; 近期中标高频(国科大20台S6526XE-32X4CC-EI/北大医院14台/清华4台S6526XE-48X6CC-HI/哈工程2台/长江大学/天坛医院等)补'热'; 现共4款同时标新+热"
+  },
+  "verified": [
+    "H3C S6526XE系列官网规格: S6526XE-32X4CC-EI(4.8T/48T+1620Mpps); S6526XE-48X4CC-EI(4.8T/48T+2000Mpps); S6526XE-32X6CC-HI(4.8T/48T+1620Mpps); S6526XE-48X6CC-HI(4.8T/48T+2000Mpps), 与库一致, 0参数变更",
+    "S6526XE官网产品页URL有效: https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526XE_EI/ 与 .../S6526XE_HI/ 均为H3C中文官网独立产品页",
+    "疑点排除1: 华为S6730-H24X6C-V2 第三方manuallib显示2.56T/1260Mpps为二手错误数据, 华为官方彩页PDF确认4.8T/48T+1620Mpps, 与库一致不更新",
+    "疑点排除2: 华为S5735-L24P4S-A-V2 部分页面(顺企网/铭枫博睿)显示126Mpps实际为L24T4S-A-V2参数或标题错标, 官方规格表及乾行捷通转载确认L24P4S-A-V2=171Mpps, 与库一致不更新",
+    "潜在新品不入库: 华为S5755-H24U4Y2CZ(2.56T/25.6T+840Mpps, ZOL/11467有记录但华为官网独立产品页不可达), 华为S6730-H48Y6C-V2(第三方b2b168显示1620Mpps, 缺官网独立页确认); 待官网独立产品页验证后下期入库",
+    "标签: 热门17款→21款(新增S6526XE系列4款); 新型号8款→12款(新增S6526XE系列4款); 无超期移除; 锐捷不标标签",
+    "URL质量: 无URL变更; S6526XE URL已确认有效"
+  ]
+}

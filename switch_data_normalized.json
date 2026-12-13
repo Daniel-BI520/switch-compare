@@ -7036,8 +7036,8 @@
       "fan_redundancy": "2个风扇插槽，1+1冗余",
       "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526XE_EI/",
       "features": "IRF2堆叠、融合AC（最大2K AP）、VXLAN、BGP EVPN、SDN/OpenFlow1.3、M-LAG、ISSU不中断升级、丢包测量",
-      "is_hot": false,
-      "is_new": false
+      "is_hot": true,
+      "is_new": true
     },
     {
       "vendor": "H3C",
@@ -7053,8 +7053,8 @@
       "fan_redundancy": "4个风扇插槽",
       "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526XE_HI/",
       "features": "IRF2堆叠、融合AC（最大2K AP）、VXLAN、BGP EVPN、SDN/OpenFlow1.3、M-LAG、ISSU不中断升级、丢包测量、6个QSFP28高密上行",
-      "is_hot": false,
-      "is_new": false
+      "is_hot": true,
+      "is_new": true
     },
     {
       "vendor": "H3C",
@@ -7070,8 +7070,8 @@
       "fan_redundancy": "2个风扇插槽，1+1冗余",
       "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526XE_EI/",
       "features": "IRF2堆叠、融合AC（最大2K AP）、VXLAN、BGP EVPN、SDN/OpenFlow1.3、M-LAG、ISSU不中断升级、丢包测量",
-      "is_hot": false,
-      "is_new": false
+      "is_hot": true,
+      "is_new": true
     },
     {
       "vendor": "H3C",
@@ -7087,8 +7087,8 @@
       "fan_redundancy": "4个风扇插槽",
       "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526XE_HI/",
       "features": "IRF2堆叠、融合AC（最大2K AP）、VXLAN、BGP EVPN、SDN/OpenFlow1.3、M-LAG、ISSU不中断升级、丢包测量、6个QSFP28高密上行",
-      "is_hot": false,
-      "is_new": false
+      "is_hot": true,
+      "is_new": true
     },
     {
       "vendor": "H3C",
@@ -9376,5 +9376,5 @@
       "is_new": true
     }
   ],
-  "update_time": "2026-12-12"
+  "update_time": "2026-12-14"
 }
