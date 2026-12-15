@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-16",
+  "summary": {
+    "新增": 9,
+    "参数更新": 0,
+    "下架": 0,
+    "停产标记": 0,
+    "URL修复": 0
+  },
+  "added": [
+    {
+      "model": "CloudEngine S6730-H48Y6C-V2",
+      "tier": "汇聚",
+      "switching_capacity": "4.8Tbps/48Tbps",
+      "forwarding_rate": "2700Mpps",
+      "ports": "48个25G SFP28 + 6个100GE QSFP28",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s6730-h-v2-25g"
+    },
+    {
+      "model": "CloudEngine S5755-H24P4Y2CZ",
+      "tier": "接入",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "786Mpps",
+      "ports": "24个10/100/1000M Base-T电口 + 4个25G SFP28 + 2个100GE QSFP28",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5755-h-gigabit"
+    },
+    {
+      "model": "CloudEngine S5755-H24U4Y2CZ",
+      "tier": "接入",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "786Mpps",
+      "ports": "24个10/100/1000M Base-T电口 + 4个25G SFP28 + 2个100GE QSFP28",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5755-h-gigabit"
+    },
+    {
+      "model": "CloudEngine S5755-H48P4Y2CZ",
+      "tier": "接入",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "822Mpps",
+      "ports": "48个10/100/1000M Base-T电口 + 4个25G SFP28 + 2个100GE QSFP28",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5755-h-gigabit"
+    },
+    {
+      "model": "CloudEngine S5755-H48U4Y2CZ",
+      "tier": "接入",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "822Mpps",
+      "ports": "48个10/100/1000M Base-T电口 + 4个25G SFP28 + 2个100GE QSFP28",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5755-h-gigabit"
+    },
+    {
+      "model": "CloudEngine S5755-H24UM4Y2CZ",
+      "tier": "接入",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "1110Mpps",
+      "ports": "24个100M/1/2.5/5/10G多速率电口 + 4个25G SFP28 + 2个100GE QSFP28",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5755-h-multi-ge"
+    },
+    {
+      "model": "CloudEngine S5755-H48UM4Y2CZ",
+      "tier": "接入",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "1470Mpps",
+      "ports": "48个100M/1/2.5/5/10G多速率电口 + 4个25G SFP28 + 2个100GE QSFP28",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5755-h-multi-ge"
+    },
+    {
+      "model": "CloudEngine S5755-H24UTM4X4Y2C",
+      "tier": "接入",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "708Mpps",
+      "ports": "12个10/100/1000M电口 + 12个100M/1/2.5/5/10G多速率电口 + 4个10GE SFP+ + 4个25G SFP28 + 2个100GE QSFP28",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5755-h-multi-ge"
+    },
+    {
+      "model": "CloudEngine S5755-H48UTM4X4Y2C",
+      "tier": "接入",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "744Mpps",
+      "ports": "36个10/100/1000M电口 + 12个100M/1/2.5/5/10G多速率电口 + 4个10GE SFP+ + 4个25G SFP28 + 2个100GE QSFP28",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5755-h-multi-ge"
+    }
+  ],
+  "param_updates": [],
+  "url_fix": [],
+  "discontinued": [],
+  "tag_changes": {
+    "new_removed": [],
+    "new_added": [],
+    "note": "现12款标'新'均≤12个月保留(S6526XE系列4款2026-01~03发布/S6550X-54H-HI 2026-04发布/S6526X-EI-G系列7款2026-11发布); 新增华为9款非12个月内新品不标'新'; 热门21款不变; 锐捷不标标签"
+  },
+  "verified": [
+    "华为CE8855-32CQ4BQ官网确认: 交换容量8Tbps/128Tbps+包转发率2400Mpps+32×40/100GE+4×200GE, 与库一致",
+    "H3C S6850-56HF官网确认: 交换容量8Tbps/128Tbps+包转发率2400Mpps+48×25GE SFP28+8×100GE QSFP28+2×1GE SFP, 与库一致",
+    "H3C S6526X-EI-G系列官网规格表确认7款与库完全一致: S6526X-28X8C(4.8T/48T+1620Mpps) S6526X-48X8C(4.8T/48T+2000Mpps) S6526X-48Y8C(8T/80T+3000Mpps) S6526X-48X4CC(4.8T/48T+2000Mpps) S6526X-28Y4CC(8T/80T+1800Mpps) S6526X-48Y4CC(8T/80T+3000Mpps) S6526X-24T24XY4CC(4.8T/48T+1620Mpps), 0参数变更",
+    "新增华为S6730-H48Y6C-V2: 中文官网独立产品页(s6730-h-v2-25g)技术规格4.8T/48T+2700Mpps+48×25G+6×100G; 英文国际站显示980Mpps/3.6T为国际版, 以中文官网为准; 2025-03产品全家福已收录(发布超12个月不标新)",
+    "新增华为S5755-H千兆PoE款4款: 官网s5755-h-gigabit产品页规格表明确列出H24P4Y2CZ(786Mpps,PoE+840W)/H24U4Y2CZ(786Mpps,PoE++1728W)/H48P4Y2CZ(822Mpps,PoE+1680W)/H48U4Y2CZ(822Mpps,PoE++2870W), 均3电源N+1备份2扩展槽; 与库内T款同系列",
+    "新增华为S5755-H多速率系列4款: 官网s5755-h-multi-ge产品页规格表确认H24UTM4X4Y2C(708Mpps,2电源1+1)/H48UTM4X4Y2C(744Mpps,2电源1+1)/H24UM4Y2CZ(1110Mpps,3电源N+1)/H48UM4Y2CZ(1470Mpps,3电源N+1), 均90W PoE++; 交换容量2.56/25.6T, Wi-Fi7时代高端接入",
+    "URL质量: 新增9款URL均为华为中文官网e.huawei.com/cn独立产品页, 已抓取验证200可访问; 现有URL无变更",
+    "不入库说明: 华为S5755-H2.5GE系列(H24N4Y-A/H48N4Y-A/H24UN4Y2CZ/H48UN4Y2CZ)为2.5GE电口定位与多速率/千兆细分, 官网产品页未单列独立页暂缓; H3C S9827等AI智算800G定位暂不入库"
+  ]
+}
