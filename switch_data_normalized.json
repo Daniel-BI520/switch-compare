@@ -3664,7 +3664,7 @@
       "model": "S5130S-10MS-UPWR-EI",
       "tier": "接入",
       "switching_capacity": "672Gbps/6.72Tbps",
-      "forwarding_rate": "126Mpps",
+      "forwarding_rate": "132Mpps",
       "ports": "8个2.5G电口(PoE++ UPOE)，2个万兆SFP+",
       "poe_support": "支持PoE++ UPOE（8口）",
       "expansion_slots": "0",
@@ -3682,7 +3682,7 @@
       "model": "S5130S-10P-EI",
       "tier": "接入",
       "switching_capacity": "672Gbps/6.72Tbps",
-      "forwarding_rate": "102Mpps",
+      "forwarding_rate": "132Mpps",
       "ports": "8个10/100/1000BASE-T端口，2个1000BASE-X SFP端口",
       "poe_support": "不支持",
       "expansion_slots": "无",
@@ -3699,7 +3699,7 @@
       "model": "S5130S-16S-PWR-EI",
       "tier": "接入",
       "switching_capacity": "672Gbps/6.72Tbps",
-      "forwarding_rate": "126Mpps",
+      "forwarding_rate": "159Mpps",
       "ports": "12个10/100/1000BASE-T以太网端口(PoE+)，2个千兆电口，2个万兆SFP+",
       "poe_support": "支持PoE+（12口）",
       "expansion_slots": "0",
@@ -3717,7 +3717,7 @@
       "model": "S5130S-16S-UPWR-EI-Q",
       "tier": "接入",
       "switching_capacity": "672Gbps/6.72Tbps",
-      "forwarding_rate": "126Mpps",
+      "forwarding_rate": "159Mpps",
       "ports": "12个10/100/1000BASE-T以太网端口(PoE++ UPOE)，2个千兆电口，2个万兆SFP+",
       "poe_support": "支持PoE++ UPOE（12口）",
       "expansion_slots": "0",
@@ -3735,7 +3735,7 @@
       "model": "S5130S-20P-EI",
       "tier": "接入",
       "switching_capacity": "672Gbps/6.72Tbps",
-      "forwarding_rate": "114Mpps",
+      "forwarding_rate": "159Mpps",
       "ports": "16个10/100/1000BASE-T自适应以太网端口，4个1000BASE-X SFP端口",
       "poe_support": "不支持",
       "expansion_slots": "0（固化端口）",
@@ -3847,7 +3847,7 @@
       "model": "S5130S-28P-EI",
       "tier": "接入",
       "switching_capacity": "672Gbps/6.72Tbps",
-      "forwarding_rate": "126Mpps",
+      "forwarding_rate": "171Mpps",
       "ports": "24个10/100/1000BASE-T端口，4个1000BASE-X SFP端口",
       "poe_support": "不支持",
       "expansion_slots": "无",
@@ -3864,7 +3864,7 @@
       "model": "S5130S-28P-PWR-EI",
       "tier": "接入",
       "switching_capacity": "672Gbps/6.72Tbps",
-      "forwarding_rate": "126Mpps",
+      "forwarding_rate": "171Mpps",
       "ports": "24个10/100/1000BASE-T PoE+端口，4个1000BASE-X SFP端口",
       "poe_support": "支持PoE+（802.3at），单端口最大30W",
       "expansion_slots": "无",
@@ -4010,7 +4010,7 @@
       "model": "S5130S-28TP-EI",
       "tier": "接入",
       "switching_capacity": "672Gbps/6.72Tbps",
-      "forwarding_rate": "126Mpps",
+      "forwarding_rate": "171Mpps",
       "ports": "24个10/100/1000BASE-T电口，2个GE Combo电口，2个SFP Combo光口，2个SFP光口",
       "poe_support": "否",
       "expansion_slots": "--",
@@ -4232,7 +4232,7 @@
       "model": "S5130S-52P-EI",
       "tier": "接入",
       "switching_capacity": "672Gbps/6.72Tbps",
-      "forwarding_rate": "166Mpps",
+      "forwarding_rate": "207Mpps",
       "ports": "48个10/100/1000BASE-T电口，4个SFP端口",
       "poe_support": "否",
       "expansion_slots": "--",
@@ -4321,7 +4321,7 @@
       "model": "S5130S-52TP-EI",
       "tier": "接入",
       "switching_capacity": "672Gbps/6.72Tbps",
-      "forwarding_rate": "166Mpps",
+      "forwarding_rate": "207Mpps",
       "ports": "48个10/100/1000BASE-T电口，2个GE Combo电口，2个SFP Combo光口，2个SFP光口",
       "poe_support": "否",
       "expansion_slots": "--",
@@ -7037,7 +7037,7 @@
       "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526XE_EI/",
       "features": "IRF2堆叠、融合AC（最大2K AP）、VXLAN、BGP EVPN、SDN/OpenFlow1.3、M-LAG、ISSU不中断升级、丢包测量",
       "is_hot": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "vendor": "H3C",
@@ -7054,7 +7054,7 @@
       "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526XE_HI/",
       "features": "IRF2堆叠、融合AC（最大2K AP）、VXLAN、BGP EVPN、SDN/OpenFlow1.3、M-LAG、ISSU不中断升级、丢包测量、6个QSFP28高密上行",
       "is_hot": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "vendor": "H3C",
@@ -7071,7 +7071,7 @@
       "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526XE_EI/",
       "features": "IRF2堆叠、融合AC（最大2K AP）、VXLAN、BGP EVPN、SDN/OpenFlow1.3、M-LAG、ISSU不中断升级、丢包测量",
       "is_hot": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "vendor": "H3C",
@@ -7088,7 +7088,7 @@
       "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6526XE_HI/",
       "features": "IRF2堆叠、融合AC（最大2K AP）、VXLAN、BGP EVPN、SDN/OpenFlow1.3、M-LAG、ISSU不中断升级、丢包测量、6个QSFP28高密上行",
       "is_hot": true,
-      "is_new": true
+      "is_new": false
     },
     {
       "vendor": "H3C",
@@ -9529,5 +9529,5 @@
       "is_new": false
     }
   ],
-  "update_time": "2026-12-16"
+  "update_time": "2026-12-18"
 }

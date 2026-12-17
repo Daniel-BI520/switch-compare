@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-18",
+  "update_time": "2026-12-18",
+  "summary": {
+    "新增": 0,
+    "参数更新": 10,
+    "下架": 0,
+    "停产标记": 0,
+    "URL修复": 0
+  },
+  "added": [],
+  "updated": [
+    {
+      "model": "S5130S-10P-EI",
+      "field": "forwarding_rate",
+      "old": "102Mpps",
+      "new": "132Mpps",
+      "source": "H3C官网S5130S-EI产品页规格表"
+    },
+    {
+      "model": "S5130S-10MS-UPWR-EI",
+      "field": "forwarding_rate",
+      "old": "126Mpps",
+      "new": "132Mpps",
+      "source": "H3C官网S5130S-EI产品页规格表"
+    },
+    {
+      "model": "S5130S-16S-PWR-EI",
+      "field": "forwarding_rate",
+      "old": "126Mpps",
+      "new": "159Mpps",
+      "source": "H3C官网S5130S-EI产品页规格表"
+    },
+    {
+      "model": "S5130S-16S-UPWR-EI-Q",
+      "field": "forwarding_rate",
+      "old": "126Mpps",
+      "new": "159Mpps",
+      "source": "H3C官网S5130S-EI产品页规格表"
+    },
+    {
+      "model": "S5130S-20P-EI",
+      "field": "forwarding_rate",
+      "old": "114Mpps",
+      "new": "159Mpps",
+      "source": "H3C官网S5130S-EI产品页规格表"
+    },
+    {
+      "model": "S5130S-28P-EI",
+      "field": "forwarding_rate",
+      "old": "126Mpps",
+      "new": "171Mpps",
+      "source": "H3C官网S5130S-EI产品页规格表"
+    },
+    {
+      "model": "S5130S-28P-PWR-EI",
+      "field": "forwarding_rate",
+      "old": "126Mpps",
+      "new": "171Mpps",
+      "source": "H3C官网S5130S-EI产品页规格表"
+    },
+    {
+      "model": "S5130S-28TP-EI",
+      "field": "forwarding_rate",
+      "old": "126Mpps",
+      "new": "171Mpps",
+      "source": "H3C官网S5130S-EI产品页规格表"
+    },
+    {
+      "model": "S5130S-52P-EI",
+      "field": "forwarding_rate",
+      "old": "166Mpps",
+      "new": "207Mpps",
+      "source": "H3C官网S5130S-EI产品页规格表"
+    },
+    {
+      "model": "S5130S-52TP-EI",
+      "field": "forwarding_rate",
+      "old": "166Mpps",
+      "new": "207Mpps",
+      "source": "H3C官网S5130S-EI产品页规格表"
+    }
+  ],
+  "removed": [],
+  "url_fix": [],
+  "discontinued": [],
+  "tag_changes": {
+    "new_removed": [
+      "S6526XE-32X4CC-EI",
+      "S6526XE-32X6CC-HI",
+      "S6526XE-48X4CC-EI",
+      "S6526XE-48X6CC-HI"
+    ],
+    "new_added": [],
+    "hot_added": [],
+    "hot_removed": [],
+    "note": "S6526XE-EI/HI系列4款据官网Datasheet(2024-03/2024-12发布)已超12个月去'新'; 保留热门标签; S6526X-EI-G系列7款与S6550X-54H-HI(2026发布)继续标'新'; 热门21款不变; 锐捷不标标签"
+  },
+  "verified": [
+    "华为CE16800-X8/X16官网确认: 1906T/5718T+460800Mpps / 3813T/11439T+921600Mpps, 与库一致",
+    "华为S12700H-4/-8官网确认: 952/2876T+230400Mpps / 1904/5752T+460800Mpps, 与库一致",
+    "华为CE12804/08/12官方Datasheet确认: 40/80T+17280Mpps / 80/160T+34560Mpps / 120/240T+51840Mpps, 与库一致",
+    "华为CE8855-32CQ4BQ: 官网8T/128T+2400Mpps一致; CE6881-48S6CQ: 中文官网4.8T/96T+2000Mpps一致(ZOL旧数据4.8T/76.8T+1600Mpps不采用); CE6881E-48S6CQ: 官方Datasheet 2.88T+940Mpps一致",
+    "华为S6730-H24X6C-V2/S5735-S48T4XEZ-V2/S5735-L24P4S-A-V2/S5735-S48T4XEZ-V2: 官网规格表一致(171Mpps/672G为官网值, 126Mpps为旧/错数据)",
+    "H3C S5130S-EI系列: 官网产品页最新规格表10款包转发率已提升(10P=132, 10MS-UPWR=132, 16S-PWR=159, 16S-UPWR-Q=159, 20P=159, 28P=171, 28P-PWR=171, 28TP=171, 52P=207, 52TP=207), 交换容量保持672G/6.72T; 已按官网实时数据更新",
+    "H3C S5130S-MP-EI系列3款: 官网确认672G/6.72T+126/166Mpps与库一致, 0变更",
+    "H3C S6526XE-EI/HI: 官网4.8T/48T+1620/2000Mpps一致, 0参数变更; Datasheet标注2024-03/2024-12发布, 超12个月去'新'标签",
+    "H3C S6526X-EI-G系列7款: 官网规格表确认与库完全一致(28X8C=1620Mpps/48X8C=2000Mpps/48Y8C=3000Mpps/48X4CC=2000Mpps/28Y4CC=1800Mpps/48Y4CC=3000Mpps/24T24XY4CC=1620Mpps), 0参数变更",
+    "H3C S6525XE-54HF-HI官网确认: 4.8T/48T+1620Mpps; S6530X官网确认48X8C=2000Mpps 48Y8C=3000Mpps 24X8C=1620Mpps 24Y8C=1800Mpps, 均与库一致",
+    "H3C S6550X-54H-HI官网确认: 48T+9600Mpps, 与库一致; 该系列(多通道以太光, 2026发布)保留'新'标签",
+    "H3C S7506X-G/S10506X/S6850-56HF/S5560S-28F-EI/S5590系列/S6520X-54HC-EI官网确认与库一致, 0参数变更",
+    "锐捷RG-S7808C-V2官网确认86.4T/336T+57600Mpps; RG-S5750C-28GT4XS-H官网产品页确认2.56T/25.6T+786/822Mpps(非英文站216G口径); RG-S6120-20XS4VS2QXS官网彩页2.56T/25.6T+720/1260Mpps, 均与库一致",
+    "URL质量红线: 本轮无URL变更; h3c.com S5130S-EI/S5130S-MP-EI/S6526XE_HI/S6530X/ruijie.com.cn产品页均已抓取验证200可访问"
+  ]
+}
