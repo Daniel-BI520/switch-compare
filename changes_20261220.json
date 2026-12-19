@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-20",
+  "update_time": "2026-12-20",
+  "summary": {
+    "新增": 6,
+    "参数更新": 1,
+    "下架": 0,
+    "停产标记": 0,
+    "URL修复": 0,
+    "本次不入库说明": "H3C S7500X-X(S7506X-X/S7510X-X)已列入2025-11-15停止销售公告,不作为新品补入; 锐捷睿易RG-NBS8003属子品牌(ruijiery.com)不符合ruijie.com.cn/cp收录红线"
+  },
+  "added": [
+    {
+      "model": "CloudEngine XH9110-24BQ8DQ",
+      "tier": "数据中心接入",
+      "switching_capacity": "16Tbps",
+      "forwarding_rate": "4800Mpps",
+      "ports": "24个200GE + 8个400GE",
+      "url": "https://e.huawei.com/cn/products/switches/data-center-switches/xh9000"
+    },
+    {
+      "model": "CloudEngine XH9210-32DQ",
+      "tier": "数据中心接入",
+      "switching_capacity": "25.6Tbps",
+      "forwarding_rate": "19200Mpps",
+      "ports": "32个400GE + 2个10GE",
+      "url": "https://e.huawei.com/cn/products/switches/data-center-switches/xh9000"
+    },
+    {
+      "model": "CloudEngine XH9220-64DQ",
+      "tier": "数据中心接入",
+      "switching_capacity": "51.2Tbps",
+      "forwarding_rate": "19200Mpps",
+      "ports": "64个400GE + 2个10GE",
+      "url": "https://e.huawei.com/cn/products/switches/data-center-switches/xh9000"
+    },
+    {
+      "model": "CloudEngine XH9230-128DQ",
+      "tier": "数据中心接入",
+      "switching_capacity": "102.4Tbps",
+      "forwarding_rate": "21000Mpps",
+      "ports": "128个400GE + 2个10GE",
+      "url": "https://e.huawei.com/cn/products/switches/data-center-switches/xh9000"
+    },
+    {
+      "model": "CloudEngine XH9320-64EO",
+      "tier": "数据中心接入",
+      "switching_capacity": "102.4Tbps",
+      "forwarding_rate": "21000Mpps",
+      "ports": "64个800GE + 2个10GE",
+      "url": "https://e.huawei.com/cn/products/switches/data-center-switches/xh9000"
+    },
+    {
+      "model": "CloudEngine XH9330-128EO",
+      "tier": "数据中心接入",
+      "switching_capacity": "204.8Tbps",
+      "forwarding_rate": "42000Mpps",
+      "ports": "128个800GE + 2个10GE",
+      "url": "https://e.huawei.com/cn/products/switches/data-center-switches/xh9000"
+    }
+  ],
+  "updated": [
+    {
+      "model": "CE8850-32CQ-EI",
+      "field": "forwarding_rate",
+      "old": "4482Mpps",
+      "new": "3200Mpps",
+      "source": "华为官网CloudEngine 8800系列CE8850-32CQ-EI规格(32x100GE+2x10GE, 6.44T/103.04T+3200Mpps); 原4482Mpps为64x100GE型号CE8850-64CQ-EI值"
+    }
+  ],
+  "removed": [],
+  "url_fix": [],
+  "discontinued": [],
+  "tag_changes": {
+    "new_added": [],
+    "new_removed": [],
+    "hot_added": [],
+    "hot_removed": [],
+    "note": "现有8款'新'(S6526X-EI-G系列7款2026-11发布+S6550X-54H-HI 2026年发布)均≤12个月保留; 新增华为XH9000系列2025年发布超12个月不标'新'; 热门21款(华为6+H3C15)不变; 锐捷不标标签"
+  },
+  "verified": [
+    "华为CE8850-32CQ-EI: 官网32x100GE+2x10GE, 6.44T/103.04T+3200Mpps(原4482Mpps为CE8850-64CQ-EI 64x100GE值, 已修正); 型号仍在华为support全产品列表在售",
+    "华为XH9000系列6款: 中文官网独立产品页规格表确认 XH9110-24BQ8DQ=16T+4800Mpps XH9210-32DQ=25.6T+19200Mpps XH9220-64DQ=51.2T+19200Mpps XH9230-128DQ=102.4T+21000Mpps XH9320-64EO=102.4T+21000Mpps XH9330-128EO=204.8T+42000Mpps; 2025-03华为星河AI网络发布, 2026-09全联接大会XH9300系列NPO升级, 中文官网在售",
+    "H3C S5590-28S8XC-HI/S5590-48S4XC-HI: 官网2.56T/25.6T+660/930Mpps与库一致, 0变更",
+    "锐捷RG-S5750C-28GT4XS-H: 官网ruijie.com.cn/cp/产品页确认2.56T/25.6T+786/822Mpps与库一致, URL有效",
+    "H3C S7500X-X系列: 2025-11-15停止销售公告涉及, 不作为新型号补入; 库内S7506X-G等S7500X系列不受影响",
+    "URL质量红线: 新增6条URL均e.huawei.com/cn独立产品页; CE8850-32CQ-EI URL(ce8800系列页)有效"
+  ]
+}
