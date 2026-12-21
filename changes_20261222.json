@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-22",
+  "update_time": "2026-12-22",
+  "summary": {
+    "新增": 10,
+    "参数更新": 1,
+    "下架": 0,
+    "停产标记": 0,
+    "URL修复": 0,
+    "总型号": 569,
+    "厂商分布": {
+      "华为": 205,
+      "H3C": 264,
+      "锐捷": 100
+    }
+  },
+  "added": [
+    {
+      "model": "S5560X-30F-EI",
+      "tier": "汇聚",
+      "switching_capacity": "756Gbps/7.56Tbps",
+      "forwarding_rate": "222Mpps/396Mpps",
+      "ports": "24个100/1000BASE-X SFP端口（其中8个与千兆电口Combo），4个1/10GE SFP+端口",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5500/S5560X-EI/"
+    },
+    {
+      "model": "S5560X-54F-EI",
+      "tier": "汇聚",
+      "switching_capacity": "756Gbps/7.56Tbps",
+      "forwarding_rate": "252Mpps/594Mpps",
+      "ports": "48个100/1000BASE-X SFP端口（其中8个与千兆电口Combo），4个1/10GE SFP+端口",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5500/S5560X-EI/"
+    },
+    {
+      "model": "S5560X-30C-PWR-EI",
+      "tier": "接入",
+      "switching_capacity": "756Gbps/7.56Tbps",
+      "forwarding_rate": "222Mpps/396Mpps",
+      "ports": "24个10/100/1000BASE-T端口（含8个combo口），4个1/10GE SFP+端口，支持PoE+",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5500/S5560X-EI/"
+    },
+    {
+      "model": "S5560X-54C-PWR-EI",
+      "tier": "接入",
+      "switching_capacity": "756Gbps/7.56Tbps",
+      "forwarding_rate": "252Mpps/594Mpps",
+      "ports": "48个10/100/1000BASE-T端口（含8个combo口），4个1/10GE SFP+端口，支持PoE+",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5500/S5560X-EI/"
+    },
+    {
+      "model": "S5560X-54S-EI",
+      "tier": "汇聚",
+      "switching_capacity": "756Gbps/7.56Tbps",
+      "forwarding_rate": "252Mpps/594Mpps",
+      "ports": "48个10/100/1000BASE-T端口，4个1/10GE SFP+端口，2个40GE QSFP+端口",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5500/S5560X-EI/"
+    },
+    {
+      "model": "S5590-48TS4X2QC-EI",
+      "tier": "汇聚",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "672Mpps",
+      "ports": "24个10/100/1000BASE-T端口，24个100/1000 SFP端口，4个1/10GE SFP+端口，2个40GE QSFP+端口",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/Home/Detail_Material_List/Specifications/"
+    },
+    {
+      "model": "S5590-8N24NS6X-EI",
+      "tier": "汇聚",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "672Mpps",
+      "ports": "8个1/2.5G BASE-T端口，24个1/2.5G SFP端口，6个1/10GE SFP+端口",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/Home/Detail_Material_List/Specifications/"
+    },
+    {
+      "model": "S5590-48NS6X-EI",
+      "tier": "汇聚",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "852Mpps",
+      "ports": "48个1/2.5G SFP端口，6个1/10GE SFP+端口",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/Home/Detail_Material_List/Specifications/"
+    },
+    {
+      "model": "S5735-L24T4XE-D-V2",
+      "tier": "接入",
+      "switching_capacity": "672Gbps/6.72Tbps",
+      "forwarding_rate": "171Mpps",
+      "ports": "24个10/100/1000BASE-T以太网端口，4个万兆SFP+，2个12GE专用堆叠口",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5735-l-v2"
+    },
+    {
+      "model": "S5735-L48T4XE-D-V2",
+      "tier": "接入",
+      "switching_capacity": "672Gbps/6.72Tbps",
+      "forwarding_rate": "207Mpps",
+      "ports": "24个10/100/1000BASE-T以太网端口，4个万兆SFP+，2个12GE专用堆叠口",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5735-l-v2"
+    }
+  ],
+  "updated": [
+    {
+      "model": "S5590-24X4YC-EI",
+      "field": "forwarding_rate",
+      "old": "1110Mpps",
+      "new": "1200Mpps",
+      "source": "H3C官网S5590-EI产品规格表2/2：交换容量2.56Tbps/25.6Tbps，包转发率1200Mpps；原1110Mpps与官网不符"
+    }
+  ],
+  "removed": [],
+  "url_fix": [],
+  "discontinued": [],
+  "tag_changes": {
+    "new_added": [],
+    "new_removed": [],
+    "hot_added": [],
+    "hot_removed": [],
+    "note": "现有8款‘新’均为2026年发布且距本次≤12个月，保留；热门21款（华为6+H3C15）不变；锐捷不标标签；本轮补录均为历史在售/渠道型号，不标‘新’"
+  },
+  "verified": [
+    "H3C S5135S-EI系列24款：官网系列规格表交换容量/包转发率与库一致，0变更",
+    "H3C S5560X-EI系列8个主力型号：官网756G/7.56T及222/252/396/594Mpps核对；补录此前缺失5款",
+    "H3C S5590-EI规格表2/2：24X4YC=2.56T/25.6T+1200Mpps（修正转发率），48TS4X2QC=672Mpps、8N24NS6X=672Mpps、48NS6X=852Mpps，并补录3款",
+    "H3C S5590-EI规格表1/2六款：2.4T/24T+672Mpps与库一致",
+    "华为S5735-L-V2系列官方表：L24T4XE-A/D=171Mpps、L48T4XE-A/D=207Mpps、672G/6.72T；补录D-V2两款",
+    "华为S6730-H-V2两款及锐捷RG-S2910XS-E/RG-S6120系列抽查：核心参数与官网/官方彩页一致",
+    "本轮按系列页/搜索摘要重点比对约66款（含新增候选），其余503款沿用上轮已校验基线，未逐页爬取",
+    "新增10条URL均为厂商中文官网 /cn/ 或锐捷 /cp/ 域名；H3C两系列页与华为S5735-L-V2页均访问成功"
+  ]
+}
