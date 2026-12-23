@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-24",
+  "update_time": "2026-12-24",
+  "summary": {
+    "新增": 4,
+    "参数更新": 3,
+    "下架": 0,
+    "停产标记": 4,
+    "URL修复": 1,
+    "失效URL清空": 4,
+    "总型号": 573,
+    "厂商分布": {
+      "华为": 206,
+      "H3C": 265,
+      "锐捷": 102
+    },
+    "热门标签": 21,
+    "新品标签": 8
+  },
+  "added": [
+    {
+      "model": "RG-S5310-48GT4XS-P-E",
+      "vendor": "锐捷",
+      "tier": "接入",
+      "switching_capacity": "1.36Tbps/13.6Tbps",
+      "forwarding_rate": "560Mpps/770Mpps",
+      "ports": "48个千兆电口 + 4个10G SFP+光口",
+      "url": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s531048gt4xspe/"
+    },
+    {
+      "model": "RG-S5310-24SFP4XS-E",
+      "vendor": "锐捷",
+      "tier": "接入",
+      "switching_capacity": "1.36Tbps/13.6Tbps",
+      "forwarding_rate": "291Mpps/770Mpps",
+      "ports": "24个千兆SFP光口 + 4个10G SFP+光口",
+      "url": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s531024sfp4xse/"
+    },
+    {
+      "model": "S6850-56HF-H1",
+      "vendor": "H3C",
+      "tier": "接入",
+      "switching_capacity": "8Tbps/128Tbps",
+      "forwarding_rate": "2400Mpps",
+      "ports": "48个万/25GE SFP28端口 + 8个100GE QSFP28端口 + 2个千兆/万兆SFP端口",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6800/S6850/"
+    },
+    {
+      "model": "S5731-H48HB4XZ",
+      "vendor": "华为",
+      "tier": "汇聚",
+      "switching_capacity": "1.28Tbps/12.8Tbps",
+      "forwarding_rate": "720Mpps",
+      "ports": "16个光电SFP端口，28个光电1/2.5GE SFP端口，4个1/2.5/10GE光电SFP+端口，4个万兆SFP+端口",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5731-h-hybrid-optical-electrical"
+    }
+  ],
+  "updated": [
+    {
+      "model": "RG-S5760C-24GT8XS-X",
+      "changes": {
+        "series": [
+          "RG-S5760-X 系列",
+          "RG-S5760C"
+        ],
+        "ports": [
+          "24个千兆电口 + 8个10G SFP+",
+          "24个10/100/1000M自适应电口，8个1G/10G SFP+光口"
+        ],
+        "expansion_slots": [
+          "",
+          "1个扩展插槽（支持M5000X-4XS2CQ扩展模块）"
+        ],
+        "power_redundancy": [
+          "双电源1+1冗余",
+          "支持，1+1冗余"
+        ],
+        "fan_redundancy": [
+          "模块化风扇",
+          "智能调速风扇"
+        ],
+        "features": [
+          "24千兆电+8万兆光、VSU虚拟化、三层路由全特性",
+          "VSU虚拟化、VXLAN三层网关、EVPN、M-LAG、CPP/NFPP安全、sFlow、三层路由、模块化双电源"
+        ]
+      }
+    },
+    {
+      "model": "RG-S5760C-48GT4XS-X",
+      "changes": {
+        "series": [
+          "RG-S5760-X 系列",
+          "RG-S5760C"
+        ],
+        "ports": [
+          "48个千兆电口 + 4个10G SFP+",
+          "48个10/100/1000M自适应电口，4个1G/10G SFP+光口"
+        ],
+        "expansion_slots": [
+          "",
+          "1个扩展插槽（支持M5000X-4XS2CQ扩展模块）"
+        ],
+        "power_redundancy": [
+          "双电源1+1冗余",
+          "支持，1+1冗余"
+        ],
+        "fan_redundancy": [
+          "模块化风扇",
+          "智能调速风扇"
+        ],
+        "features": [
+          "48千兆电+4万兆光、高密接入汇聚",
+          "VSU虚拟化、VXLAN三层网关、EVPN、M-LAG、CPP/NFPP安全、sFlow、三层路由、模块化双电源"
+        ]
+      }
+    },
+    {
+      "model": "S5731-H24HB4XZ",
+      "changes": {
+        "forwarding_rate": [
+          "525Mpps",
+          "720Mpps"
+        ],
+        "ports": [
+          "24个多速率Base-T端口，4个万兆上行端口",
+          "20个光电1/2.5GE SFP端口，4个1/2.5/10GE光电SFP+端口，4个万兆SFP+端口"
+        ],
+        "url": [
+          "https://e.huawei.com/cn/products/switches/campus-switches/s5731-h",
+          "https://e.huawei.com/cn/products/switches/campus-switches/s5731-h-hybrid-optical-electrical"
+        ],
+        "expansion_slots": [
+          "1个扩展插槽",
+          "1个扩展插槽，支持2*40GE、2*25GE或8*10GE光子卡"
+        ]
+      }
+    }
+  ],
+  "discontinued": [
+    "CloudEngine S5731-H24P4XC",
+    "CloudEngine S5731-H24T4XC",
+    "CloudEngine S5731-H48P4XC",
+    "S5731-H48T4XC"
+  ],
+  "url_cleared": [
+    "CloudEngine S5731-H24P4XC",
+    "CloudEngine S5731-H24T4XC",
+    "CloudEngine S5731-H48P4XC",
+    "S5731-H48T4XC"
+  ],
+  "checked_series": [
+    "华为 CloudEngine S5731-H（含Multi-GE）",
+    "H3C S6520X-EI",
+    "H3C S6850",
+    "锐捷 RG-S5760C",
+    "锐捷 RG-S5310-E"
+  ],
+  "notes": [
+    "H3C S6520X-EI、S6850 与锐捷 S5760C、S5310-E 中文官网核心参数与库值一致。",
+    "4款标准S5731-H中文产品页404且无替代中文官网页，按规则标记已停产、清空URL；历史参数未删除。",
+    "上述4款库内交换容量2T/20T、包转发580/620Mpps与官方彩页转载值存在口径疑问，因官网实时页已下架，未依据第三方来源擅改，列为待人工复核。",
+    "热门/新品标签沿用近期中标与上市时间口径，本轮无新增样本，保持不变。"
+  ]
+}
