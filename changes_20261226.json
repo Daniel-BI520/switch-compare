@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-26",
+  "update_time": "2026-12-26",
+  "summary": {
+    "新增": 3,
+    "参数更新": 11,
+    "下架": 0,
+    "停产标记": 3,
+    "失效URL清空": 3,
+    "URL修复": 3,
+    "删除型号": 0,
+    "总型号": 576,
+    "厂商分布": {
+      "华为": 206,
+      "H3C": 265,
+      "锐捷": 105
+    },
+    "热门标签": 21,
+    "新品标签": 8
+  },
+  "added": [
+    {
+      "model": "RG-S5300-24GT2SFP2XS-E",
+      "vendor": "锐捷",
+      "tier": "接入",
+      "switching_capacity": "672Gbps/6.72Tbps",
+      "forwarding_rate": "144Mpps/197Mpps",
+      "ports": "24个10/100/1000M自适应电口 + 2个千兆SFP光口 + 2个1G/10G SFP+光口（默认1G，10G需单独授权）",
+      "poe_support": "不支持",
+      "url": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s530024gt2sfp2xse/"
+    },
+    {
+      "model": "RG-S5300-24GT2SFP2XS-P-E",
+      "vendor": "锐捷",
+      "tier": "接入",
+      "switching_capacity": "672Gbps/6.72Tbps",
+      "forwarding_rate": "144Mpps/197Mpps",
+      "ports": "24个10/100/1000M自适应PoE+电口 + 2个千兆SFP光口 + 2个1G/10G SFP+光口（默认1G，10G需单独授权）",
+      "poe_support": "支持PoE+（802.3af/at），整机PoE最大输出370W",
+      "url": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s530024gt2sfp2xspe/"
+    },
+    {
+      "model": "RG-S5300-24GT4XS-P-E",
+      "vendor": "锐捷",
+      "tier": "接入",
+      "switching_capacity": "672Gbps/6.72Tbps",
+      "forwarding_rate": "171Mpps/260Mpps",
+      "ports": "24个10/100/1000M自适应PoE+电口 + 4个1G/10G SFP+光口",
+      "poe_support": "支持PoE+（802.3af/at），整机PoE最大输出370W",
+      "url": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s530024gt4xspe/"
+    }
+  ],
+  "updated": [
+    {
+      "model": "S5130S-24UN8X-EI-G-V2",
+      "vendor": "H3C",
+      "changes": {
+        "series": [
+          "S5130S-EI-G系列",
+          "S5130S-EI-G-V2系列"
+        ],
+        "ports": [
+          "24个1G/2.5G BASE-T多速率电口 + 8个SFP+万兆光口",
+          "24个10/100/1000/2.5G BASE-T PoE++电口 + 8个1G/2.5G/10G BASE-X SFP+端口"
+        ],
+        "poe_support": [
+          "否",
+          "是（PoE++，802.3bt）"
+        ],
+        "power_redundancy": [
+          "固定电源",
+          "2个电源模块槽位（可插拔电源，可选单/双电源）"
+        ],
+        "fan_redundancy": [
+          "无风扇",
+          "2个固定风扇"
+        ],
+        "features": [
+          "多速率电口(2.5G/1G)、高密度SFP+上联、IRF智能弹性架构",
+          "多速率电口(2.5G/1G)、PoE++、高密度SFP+上联、IRF2智能弹性架构、静态路由/RIP/OSPF/BGP"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-48UN6X-EI-G-V2",
+      "vendor": "H3C",
+      "changes": {
+        "series": [
+          "S5130S-EI-G系列",
+          "S5130S-EI-G-V2系列"
+        ],
+        "ports": [
+          "48个1G/2.5G BASE-T多速率电口 + 6个SFP+万兆光口",
+          "48个10/100/1000/2.5G BASE-T PoE++电口 + 6个1G/2.5G/10G BASE-X SFP+端口"
+        ],
+        "poe_support": [
+          "否",
+          "是（PoE++，802.3bt）"
+        ],
+        "power_redundancy": [
+          "固定电源",
+          "2个电源模块槽位（可插拔电源，可选单/双电源）"
+        ],
+        "fan_redundancy": [
+          "无风扇",
+          "2个固定风扇"
+        ],
+        "features": [
+          "多速率电口(2.5G/1G)、高密度SFP+上联、IRF智能弹性架构",
+          "多速率电口(2.5G/1G)、PoE++、高密度SFP+上联、IRF2智能弹性架构、静态路由/RIP/OSPF/BGP"
+        ]
+      }
+    },
+    {
+      "model": "RG-S5300-24GT4XS-E",
+      "vendor": "锐捷",
+      "changes": {
+        "forwarding_rate": [
+          "144Mpps/197Mpps",
+          "171Mpps/260Mpps"
+        ],
+        "power_redundancy": [
+          "固化单电源（支持RPS冗余）",
+          "内置单电源，不支持双电源冗余"
+        ],
+        "fan_redundancy": [
+          "智能调速风扇",
+          "V3硬件版本无风扇，自然散热"
+        ]
+      }
+    },
+    {
+      "model": "RG-S5300-48GT2SFP2XS-E",
+      "vendor": "锐捷",
+      "changes": {
+        "forwarding_rate": [
+          "207Mpps/260Mpps",
+          "166Mpps/219Mpps"
+        ],
+        "power_redundancy": [
+          "固化单电源（支持RPS冗余）",
+          "内置单电源，不支持双电源冗余"
+        ]
+      }
+    },
+    {
+      "model": "RG-S5300-48GT4XS-E",
+      "vendor": "锐捷",
+      "changes": {
+        "forwarding_rate": [
+          "166Mpps/219Mpps",
+          "207Mpps/260Mpps"
+        ],
+        "power_redundancy": [
+          "固化单电源（支持RPS冗余）",
+          "内置单电源，不支持双电源冗余"
+        ]
+      }
+    },
+    {
+      "model": "RG-S5300-12GT2SFP2XS-E",
+      "vendor": "锐捷",
+      "changes": {
+        "url": [
+          "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s530024gt2sfp2xspe/",
+          ""
+        ]
+      }
+    },
+    {
+      "model": "RG-S5300-12GT2SFP2XS-P-E",
+      "vendor": "锐捷",
+      "changes": {
+        "url": [
+          "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s530024gt2sfp2xspe/",
+          ""
+        ]
+      }
+    },
+    {
+      "model": "RG-S5300-24GT4SFP2XS-E",
+      "vendor": "锐捷",
+      "changes": {
+        "url": [
+          "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s530048gt2sfp2xse/",
+          ""
+        ]
+      }
+    },
+    {
+      "model": "S5590-48TS4X2QC-EI",
+      "vendor": "H3C",
+      "changes": {
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/Home/Detail_Material_List/Specifications/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/"
+        ]
+      }
+    },
+    {
+      "model": "S5590-8N24NS6X-EI",
+      "vendor": "H3C",
+      "changes": {
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/Home/Detail_Material_List/Specifications/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/"
+        ]
+      }
+    },
+    {
+      "model": "S5590-48NS6X-EI",
+      "vendor": "H3C",
+      "changes": {
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/Home/Detail_Material_List/Specifications/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/"
+        ]
+      }
+    }
+  ],
+  "discontinued": [
+    "RG-S5300-12GT2SFP2XS-E",
+    "RG-S5300-12GT2SFP2XS-P-E",
+    "RG-S5300-24GT4SFP2XS-E"
+  ],
+  "url_cleared": [
+    "RG-S5300-12GT2SFP2XS-E",
+    "RG-S5300-12GT2SFP2XS-P-E",
+    "RG-S5300-24GT4SFP2XS-E"
+  ],
+  "url_repaired": [
+    {
+      "model": "S5590-48TS4X2QC-EI",
+      "old": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/Home/Detail_Material_List/Specifications/",
+      "new": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/"
+    },
+    {
+      "model": "S5590-8N24NS6X-EI",
+      "old": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/Home/Detail_Material_List/Specifications/",
+      "new": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/"
+    },
+    {
+      "model": "S5590-48NS6X-EI",
+      "old": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/Home/Detail_Material_List/Specifications/",
+      "new": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S5500/S5590_EI/"
+    }
+  ],
+  "checked_series": [
+    "H3C S5135S-EI",
+    "H3C S5130S-EI-G-V2",
+    "H3C S5590-EI",
+    "华为 CloudEngine S5735-L-V2",
+    "华为 CloudEngine S5735-S-V2",
+    "锐捷 RG-S5300-E"
+  ],
+  "notes": [
+    "华为S5735-L-V2/S5735-S-V2全部在库型号交换容量与包转发率同官网一致，未进入详情深挖。",
+    "H3C S5130S-EI-G-V2核心性能口径与官网中文页当前索引一致；修正24UN8X/48UN6X的PoE、电源与系列归属。",
+    "锐捷S5300-E三款型号包转发率按官网硬件规格表纠正；补录3款官网在售型号。",
+    "3款锐捷型号未检索到对应中文官网独立页，其中2款此前已停产；统一保留历史参数、标记已停产并清空错配URL。",
+    "热门/新品标签沿用近期中标与上市清单，本轮无新增样本或到期证据，保持不变；锐捷标签保持全空。"
+  ]
+}
