@@ -1,0 +1,570 @@
+{
+  "date": "2026-12-28",
+  "update_time": "2026-12-28",
+  "summary": {
+    "新增": 9,
+    "参数或字段更新": 23,
+    "下架停产标记": 1,
+    "失效URL清空": 2,
+    "URL修复": 10,
+    "删除型号": 0,
+    "总型号": 585,
+    "厂商分布": {
+      "华为": 206,
+      "H3C": 274,
+      "锐捷": 105
+    },
+    "热门标签": 21,
+    "新品标签": 8
+  },
+  "added": [
+    {
+      "model": "S5120V3-36F-EI",
+      "vendor": "H3C",
+      "tier": "接入",
+      "switching_capacity": "758Gbps/7.58Tbps",
+      "forwarding_rate": "144Mpps/256Mpps",
+      "ports": "8个10/100/1000BASE-T电口 + 24个100/1000BASE-X SFP光口 + 4个1/10GE SFP+口",
+      "poe_support": "不支持",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5120/S5120V3_EI/"
+    },
+    {
+      "model": "S5120V3-54S-EI",
+      "vendor": "H3C",
+      "tier": "接入",
+      "switching_capacity": "758Gbps/7.58Tbps",
+      "forwarding_rate": "166Mpps/333Mpps",
+      "ports": "48个10/100/1000BASE-T电口 + 6个千兆SFP光口",
+      "poe_support": "不支持",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5120/S5120V3_EI/"
+    },
+    {
+      "model": "S5120V3-54S-PWR-EI",
+      "vendor": "H3C",
+      "tier": "接入",
+      "switching_capacity": "758Gbps/7.58Tbps",
+      "forwarding_rate": "166Mpps/333Mpps",
+      "ports": "48个10/100/1000BASE-T PoE+电口 + 6个千兆SFP光口",
+      "poe_support": "支持PoE+（802.3af/at），PoE输出功率370W",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5120/S5120V3_EI/"
+    },
+    {
+      "model": "S5120V3-28P-EI-H1",
+      "vendor": "H3C",
+      "tier": "接入",
+      "switching_capacity": "758Gbps/7.58Tbps",
+      "forwarding_rate": "144Mpps/256Mpps",
+      "ports": "24个10/100/1000BASE-T电口 + 4个千兆SFP光口",
+      "poe_support": "不支持",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5120/S5120V3_EI/"
+    },
+    {
+      "model": "S5120V3-28F-EI-H1",
+      "vendor": "H3C",
+      "tier": "接入",
+      "switching_capacity": "758Gbps/7.58Tbps",
+      "forwarding_rate": "144Mpps/256Mpps",
+      "ports": "8个10/100/1000BASE-T电口 + 24个100/1000BASE-X SFP光口 + 4个1/10GE SFP+口",
+      "poe_support": "不支持",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5120/S5120V3_EI/"
+    },
+    {
+      "model": "S5120V3-52P-EI-H1",
+      "vendor": "H3C",
+      "tier": "接入",
+      "switching_capacity": "758Gbps/7.58Tbps",
+      "forwarding_rate": "166Mpps/333Mpps",
+      "ports": "48个10/100/1000BASE-T电口 + 4个千兆SFP光口",
+      "poe_support": "不支持",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5120/S5120V3_EI/"
+    },
+    {
+      "model": "S5120V3-52F-EI-H1",
+      "vendor": "H3C",
+      "tier": "接入",
+      "switching_capacity": "758Gbps/7.58Tbps",
+      "forwarding_rate": "166Mpps/333Mpps",
+      "ports": "2个10/100/1000BASE-T电口 + 48个100/1000BASE-X SFP光口 + 4个1/10GE SFP+口",
+      "poe_support": "不支持",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5120/S5120V3_EI/"
+    },
+    {
+      "model": "S6520X-16ST-SI",
+      "vendor": "H3C",
+      "tier": "接入",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "240Mpps",
+      "ports": "16个1/2.5/10GE SFP+端口（其中2个为Combo 1G/2.5G/5G/10G BASE-T电口）",
+      "poe_support": "不支持",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+    },
+    {
+      "model": "S6520X-24ST-SI",
+      "vendor": "H3C",
+      "tier": "汇聚",
+      "switching_capacity": "2.56Tbps/25.6Tbps",
+      "forwarding_rate": "360Mpps",
+      "ports": "24个1/2.5/10GE SFP+端口（其中2个为Combo 1G/2.5G/5G/10G BASE-T电口）",
+      "poe_support": "不支持",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+    }
+  ],
+  "updated": [
+    {
+      "model": "S5560X-30C-EI",
+      "vendor": "H3C",
+      "changes": {
+        "ports": [
+          "24个10/100/1000BASE-T端口（含8个combo口），4个1/10GE SFP+端口",
+          "24个10/100/1000BASE-T电口 + 4个千兆SFP Combo口 + 4个1/10GE SFP+口"
+        ]
+      }
+    },
+    {
+      "model": "S5560X-34S-EI",
+      "vendor": "H3C",
+      "changes": {
+        "ports": [
+          "28个10/100/1000BASE-T端口（含4个combo口），4个1/10GE SFP+端口，2个40G QSFP+端口",
+          "28个100/1000BASE-X SFP光口 + 4个1/10GE SFP+口 + 2个40GE QSFP+口"
+        ]
+      }
+    },
+    {
+      "model": "S5560X-30F-EI",
+      "vendor": "H3C",
+      "changes": {
+        "ports": [
+          "24个100/1000BASE-X SFP端口（其中8个与千兆电口Combo），4个1/10GE SFP+端口",
+          "24个100/1000BASE-X SFP光口 + 4个1/10GE SFP+口"
+        ]
+      }
+    },
+    {
+      "model": "S5560X-54F-EI",
+      "vendor": "H3C",
+      "changes": {
+        "forwarding_rate": [
+          "252Mpps/594Mpps",
+          "252Mpps/432Mpps"
+        ],
+        "ports": [
+          "48个100/1000BASE-X SFP端口（其中8个与千兆电口Combo），4个1/10GE SFP+端口",
+          "48个100/1000BASE-X SFP光口 + 4个1/10GE SFP+口"
+        ]
+      }
+    },
+    {
+      "model": "S5560X-30C-PWR-EI",
+      "vendor": "H3C",
+      "changes": {
+        "ports": [
+          "24个10/100/1000BASE-T端口（含8个combo口），4个1/10GE SFP+端口，支持PoE+",
+          "24个10/100/1000BASE-T PoE+电口 + 4个千兆SFP Combo口 + 4个1/10GE SFP+口"
+        ]
+      }
+    },
+    {
+      "model": "S5560X-54C-PWR-EI",
+      "vendor": "H3C",
+      "changes": {
+        "forwarding_rate": [
+          "252Mpps/594Mpps",
+          "252Mpps/432Mpps"
+        ],
+        "ports": [
+          "48个10/100/1000BASE-T端口（含8个combo口），4个1/10GE SFP+端口，支持PoE+",
+          "48个10/100/1000BASE-T PoE+电口 + 4个1/10GE SFP+口"
+        ]
+      }
+    },
+    {
+      "model": "S5560X-54S-EI",
+      "vendor": "H3C",
+      "changes": {
+        "forwarding_rate": [
+          "252Mpps/594Mpps",
+          "252Mpps"
+        ],
+        "ports": [
+          "48个10/100/1000BASE-T端口，4个1/10GE SFP+端口，2个40GE QSFP+端口",
+          "48个100/1000BASE-X SFP光口 + 4个1/10GE SFP+口 + 2个40GE QSFP+口"
+        ],
+        "power_redundancy": [
+          "2个电源模块槽位，1+1冗余",
+          "固定电源（不可插拔）"
+        ],
+        "fan_redundancy": [
+          "2个风扇模块槽位",
+          "固定风扇"
+        ]
+      }
+    },
+    {
+      "model": "S5120V3-28P-EI",
+      "vendor": "H3C",
+      "changes": {
+        "series": [
+          "S5120V3 系列",
+          "S5120V3-EI系列"
+        ],
+        "switching_capacity": [
+          "432Gbps/4.32Tbps",
+          "758Gbps/7.58Tbps"
+        ],
+        "forwarding_rate": [
+          "144Mpps",
+          "144Mpps/256Mpps"
+        ],
+        "ports": [
+          "24个千兆电口 + 4个千兆SFP光口",
+          "24个10/100/1000BASE-T电口 + 4个千兆SFP光口"
+        ],
+        "poe_support": [
+          "部分型号支持",
+          "不支持"
+        ],
+        "expansion_slots": [
+          "0",
+          "无"
+        ]
+      }
+    },
+    {
+      "model": "S5120V3-28S-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "336Gbps",
+          "758Gbps/7.58Tbps"
+        ],
+        "forwarding_rate": [
+          "96Mpps",
+          "144Mpps/256Mpps"
+        ]
+      }
+    },
+    {
+      "model": "S5120V3-28S-HPWR-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "336Gbps",
+          "758Gbps/7.58Tbps"
+        ],
+        "forwarding_rate": [
+          "96Mpps",
+          "144Mpps/256Mpps"
+        ],
+        "ports": [
+          "24个10/100/1000BASE-T PoE+端口（含4个combo口），4个1/10GE SFP+端口",
+          "24个10/100/1000BASE-T PoE+电口 + 4个1/10GE SFP+口"
+        ]
+      }
+    },
+    {
+      "model": "S5120V3-54P-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "336Gbps",
+          "758Gbps/7.58Tbps"
+        ],
+        "forwarding_rate": [
+          "132Mpps",
+          "166Mpps/333Mpps"
+        ],
+        "ports": [
+          "48个10/100/1000BASE-T端口，4个千兆SFP端口，2个万兆SFP+端口",
+          "48个10/100/1000BASE-T电口 + 6个千兆SFP光口"
+        ]
+      }
+    },
+    {
+      "model": "S6520X-10XT-SI",
+      "vendor": "H3C",
+      "changes": {
+        "series": [
+          "S6520X-SI系列万兆多速率交换机",
+          "S6520X-SI系列"
+        ],
+        "power_redundancy": [
+          "固定电源",
+          "2个电源模块插槽（支持1+1冗余）"
+        ],
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+        ]
+      }
+    },
+    {
+      "model": "S6520X-16XT-SI",
+      "vendor": "H3C",
+      "changes": {
+        "series": [
+          "S6520X-SI系列万兆多速率交换机",
+          "S6520X-SI系列"
+        ],
+        "power_redundancy": [
+          "固定电源",
+          "2个电源模块插槽（支持1+1冗余）"
+        ],
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+        ]
+      }
+    },
+    {
+      "model": "S6520X-18C-SI",
+      "vendor": "H3C",
+      "changes": {
+        "power_redundancy": [
+          "双电源模块，1+1冗余",
+          "2个电源模块插槽（支持1+1冗余）"
+        ],
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+        ]
+      }
+    },
+    {
+      "model": "S6520X-26MC-SI",
+      "vendor": "H3C",
+      "changes": {
+        "series": [
+          "S6520X-SI系列万兆多速率交换机",
+          "S6520X-SI系列"
+        ],
+        "power_redundancy": [
+          "可选冗余电源",
+          "2个电源模块插槽（支持1+1冗余）"
+        ],
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+        ]
+      }
+    },
+    {
+      "model": "S6520X-26MC-UPWR-SI",
+      "vendor": "H3C",
+      "changes": {
+        "series": [
+          "S6520X-SI系列万兆多速率交换机",
+          "S6520X-SI系列"
+        ],
+        "power_redundancy": [
+          "可选冗余电源",
+          "2个电源模块插槽（支持1+1冗余）"
+        ],
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+        ]
+      }
+    },
+    {
+      "model": "S6520X-26C-SI",
+      "vendor": "H3C",
+      "changes": {
+        "power_redundancy": [
+          "双电源模块，1+1冗余",
+          "2个电源模块插槽（支持1+1冗余）"
+        ],
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+        ]
+      }
+    },
+    {
+      "model": "S6520X-26XC-UPWR-SI",
+      "vendor": "H3C",
+      "changes": {
+        "series": [
+          "S6520X-SI系列万兆多速率交换机",
+          "S6520X-SI系列"
+        ],
+        "power_redundancy": [
+          "可选冗余电源",
+          "2个电源模块插槽（支持1+1冗余）"
+        ],
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+        ]
+      }
+    },
+    {
+      "model": "S6520X-54XC-UPWR-SI",
+      "vendor": "H3C",
+      "changes": {
+        "series": [
+          "S6520X-SI系列万兆多速率交换机",
+          "S6520X-SI系列"
+        ],
+        "power_redundancy": [
+          "可选冗余电源",
+          "2个电源模块插槽（支持1+1冗余）"
+        ],
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+        ]
+      }
+    },
+    {
+      "model": "RG-S5310-48GT4XS",
+      "vendor": "锐捷",
+      "changes": {
+        "switching_capacity": [
+          "336Gbps",
+          "688Gbps/6.88Tbps"
+        ],
+        "forwarding_rate": [
+          "108Mpps",
+          "207Mpps/363Mpps"
+        ],
+        "ports": [
+          "48个千兆电口，4个万兆光口",
+          "48个10/100/1000M自适应电口 + 4个1G/10G SFP+光口"
+        ],
+        "power_redundancy": [
+          "无",
+          "2个模块化电源插槽，至少配置1个电源，支持1+1冗余"
+        ],
+        "url": [
+          "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s531024gt4xse/",
+          "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s531048gt4xs"
+        ]
+      }
+    },
+    {
+      "model": "RG-S6120-24XMG4XS4VS-UP-E",
+      "vendor": "锐捷",
+      "changes": {
+        "url": [
+          "https://www.ruijie.com.cn/cp/jh-yqw-hjjh/RG-S6120-48XS8CQ/",
+          "https://www.ruijie.com.cn/cp/jh-yqw-hjjh/s612024xmg4xs4vsupe/"
+        ]
+      }
+    },
+    {
+      "model": "RG-S5350-12GT4XS-P-E",
+      "vendor": "锐捷",
+      "changes": {
+        "url": [
+          "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s530024gt2sfp2xspe/",
+          ""
+        ]
+      }
+    },
+    {
+      "model": "RG-S2910-10GT2SFP-UP-H",
+      "vendor": "锐捷",
+      "changes": {
+        "forwarding_rate": [
+          "102Mpps",
+          "27Mpps/102Mpps"
+        ],
+        "poe_support": [
+          "支持PoE/PoE+，最大PoE功率385W",
+          "支持PoE/PoE+，整机最大PoE输出720W"
+        ],
+        "url": [
+          "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s291024guph/",
+          ""
+        ]
+      }
+    }
+  ],
+  "discontinued": [
+    "RG-S2910-10GT2SFP-UP-H"
+  ],
+  "url_cleared": [
+    {
+      "model": "RG-S5350-12GT4XS-P-E",
+      "old": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s530024gt2sfp2xspe/",
+      "reason": "原URL指向S5300系列；未检索到该型号中文官网/cp/独立页"
+    },
+    {
+      "model": "RG-S2910-10GT2SFP-UP-H",
+      "old": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s291024guph/",
+      "reason": "原URL指向S2910-24G UP-H；型号已下架且未检索到中文官网独立页"
+    }
+  ],
+  "url_repaired": [
+    {
+      "model": "S6520X-10XT-SI",
+      "old": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+      "new": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+    },
+    {
+      "model": "S6520X-16XT-SI",
+      "old": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+      "new": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+    },
+    {
+      "model": "S6520X-18C-SI",
+      "old": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+      "new": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+    },
+    {
+      "model": "S6520X-26MC-SI",
+      "old": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+      "new": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+    },
+    {
+      "model": "S6520X-26MC-UPWR-SI",
+      "old": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+      "new": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+    },
+    {
+      "model": "S6520X-26C-SI",
+      "old": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+      "new": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+    },
+    {
+      "model": "S6520X-26XC-UPWR-SI",
+      "old": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+      "new": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+    },
+    {
+      "model": "S6520X-54XC-UPWR-SI",
+      "old": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6500/S6520X-EI/",
+      "new": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-SI/"
+    },
+    {
+      "model": "RG-S5310-48GT4XS",
+      "old": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s531024gt4xse/",
+      "new": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s531048gt4xs"
+    },
+    {
+      "model": "RG-S6120-24XMG4XS4VS-UP-E",
+      "old": "https://www.ruijie.com.cn/cp/jh-yqw-hjjh/RG-S6120-48XS8CQ/",
+      "new": "https://www.ruijie.com.cn/cp/jh-yqw-hjjh/s612024xmg4xs4vsupe/"
+    }
+  ],
+  "checked_series": [
+    "H3C S5560X-EI",
+    "H3C S5120V3-EI",
+    "H3C S6520X-SI",
+    "华为 CloudEngine S6730-H-V2",
+    "华为 CloudEngine S6750-S",
+    "锐捷 RG-S2910-L",
+    "锐捷 RG-S5310",
+    "锐捷 RG-S5350-E",
+    "锐捷 RG-S6120"
+  ],
+  "notes": [
+    "华为S6730-H-V2/S6750-S在库型号交换容量、包转发率与中文官网一致，未进入详情深挖。",
+    "H3C S5560X-EI纠正7款端口形态，其中54F/54C-PWR转发率改为252/432Mpps，54S改为252Mpps并修正固定电源/风扇。",
+    "H3C S5120V3-EI在库4款交换容量统一为758Gbps/7.58Tbps，转发率按28口144/256、54口166/333Mpps修正；补录7款官网型号。",
+    "H3C S6520X-SI原URL错指S6520X-EI，在库S6520X-SI记录统一修复为S6520X-SI中文系列页；补录16ST/24ST 2款。",
+    "锐捷S5310-48GT4XS核心性能按中文官网改为688Gbps/6.88Tbps、207/363Mpps；S2910-10GT2SFP-UP-H改为27/102Mpps、PoE 720W并标记停产。",
+    "热门/新品标签沿用近期中标与上市清单，本轮无新增样本或到期证据，保持不变；锐捷标签保持全空。"
+  ]
+}
