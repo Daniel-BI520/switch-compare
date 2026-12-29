@@ -1,0 +1,638 @@
+{
+  "date": "2026-12-30",
+  "update_time": "2026-12-30",
+  "summary": {
+    "新增": 9,
+    "参数或字段更新": 28,
+    "其中核心性能更新型号数": 23,
+    "争议停产恢复待核实": 4,
+    "删除型号": 0,
+    "总型号": 594,
+    "厂商分布": {
+      "华为": 208,
+      "H3C": 277,
+      "锐捷": 109
+    },
+    "热门标签": 22,
+    "新品标签": 8
+  },
+  "added": [
+    {
+      "model": "CloudEngine S8700-4",
+      "vendor": "华为",
+      "tier": "核心",
+      "switching_capacity": "68.2Tbps/307.2Tbps",
+      "forwarding_rate": "51200Mpps",
+      "ports": "4个业务槽（主控含业务端口），端口随业务板卡配置",
+      "poe_support": "支持PoE/PoE++（需配套光电混合板卡；S8700-4S不支持PoE）",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s8700"
+    },
+    {
+      "model": "S6805-56HF-G",
+      "vendor": "H3C",
+      "tier": "数据中心",
+      "switching_capacity": "4.8Tbps/96Tbps",
+      "forwarding_rate": "2000Mpps/2560Mpps",
+      "ports": "48个1/10GE SFP+口 + 8个40/100GE QSFP28口",
+      "poe_support": "不支持",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6800/S6805/Home/Detail_Material_List/Specifications/"
+    },
+    {
+      "model": "S5024PV6-EI-HPWR",
+      "vendor": "H3C",
+      "tier": "接入",
+      "switching_capacity": "672Gbps/6.72Tbps",
+      "forwarding_rate": "126Mpps",
+      "ports": "24个10/100/1000BASE-T PoE+电口 + 4个千兆SFP光口",
+      "poe_support": "支持PoE+（802.3af/at），整机PoE输出400W，单端口最大35W",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Access_Switch/S5000/S5000PV6_EI/"
+    },
+    {
+      "model": "RG-SF2920U-8GT1XS-P",
+      "vendor": "锐捷",
+      "tier": "接入",
+      "switching_capacity": "672Gbps/6.72Tbps",
+      "forwarding_rate": "126Mpps",
+      "ports": "8个10/100/1000BASE-T电口 + 1个1G/2.5G/10G SFP+光口",
+      "poe_support": "1–8号电口支持PoE/PoE+（802.3af/at），整机最大PoE输出125W",
+      "url": "https://www.ruijie.com.cn/cp/jh-yqw-jgjh/sf2920u8gt1xsp"
+    },
+    {
+      "model": "RG-S5000-48GT4XS",
+      "vendor": "锐捷",
+      "tier": "接入",
+      "switching_capacity": "672Gbps/6.72Tbps",
+      "forwarding_rate": "207Mpps",
+      "ports": "48个10/100/1000BASE-T电口 + 4个10G/1G SFP+光口",
+      "poe_support": "不支持",
+      "url": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s500048gt4xs"
+    },
+    {
+      "model": "CloudEngine S5735R-L24P4X-A-V2",
+      "vendor": "华为",
+      "tier": "接入",
+      "switching_capacity": "672Gbps/6.72Tbps",
+      "forwarding_rate": "171Mpps",
+      "ports": "24个10/100/1000BASE-T PoE+电口 + 4个10GE SFP+光口",
+      "poe_support": "支持PoE+（802.3af/at）",
+      "url": "https://e.huawei.com/cn/products/switches/campus-switches/s5735r-l-v2"
+    },
+    {
+      "model": "S6520XP-54XG-EI-G",
+      "vendor": "H3C",
+      "tier": "汇聚",
+      "switching_capacity": "4.8Tbps/48Tbps",
+      "forwarding_rate": "2000Mpps",
+      "ports": "48个1/10GE SFP+口 + 2个40GE QSFP+口 + 4个40/100GE QSFP28口",
+      "poe_support": "不支持",
+      "url": "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Park_Switches/Aggregation_Switch/S6500/S6520X-EI-G/"
+    },
+    {
+      "model": "RG-S5000-24GT4XS",
+      "vendor": "锐捷",
+      "tier": "接入",
+      "switching_capacity": "672Gbps/6.72Tbps",
+      "forwarding_rate": "171Mpps",
+      "ports": "24个10/100/1000BASE-T电口 + 4个10G/1G SFP+光口",
+      "poe_support": "不支持",
+      "url": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s500024gt4sfp"
+    },
+    {
+      "model": "RG-S5000-24GT4SFP-P",
+      "vendor": "锐捷",
+      "tier": "接入",
+      "switching_capacity": "672Gbps/6.72Tbps",
+      "forwarding_rate": "171Mpps",
+      "ports": "24个10/100/1000BASE-T PoE+电口 + 4个1G SFP光口",
+      "poe_support": "支持PoE/PoE+，24个电口支持PoE+，整机最大PoE输出370W",
+      "url": "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s500024gt4sfp"
+    }
+  ],
+  "updated": [
+    {
+      "model": "S5130S-10MS-UPWR-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "132Mpps",
+          "126Mpps"
+        ],
+        "poe_support": [
+          "支持PoE++ UPOE（8口）",
+          "支持PoE++（802.3bt），AC整机PoE输出370W / DC 740W"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-10P-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "132Mpps",
+          "102Mpps"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-16S-PWR-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "159Mpps",
+          "126Mpps"
+        ],
+        "poe_support": [
+          "支持PoE+（12口）",
+          "支持PoE+（802.3af/at），整机PoE输出125W"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-16S-UPWR-EI-Q",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "159Mpps",
+          "126Mpps"
+        ],
+        "poe_support": [
+          "支持PoE++ UPOE（12口）",
+          "支持PoE++（802.3bt），整机PoE输出370W"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-20P-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "159Mpps",
+          "114Mpps"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-28P-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "171Mpps",
+          "126Mpps"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-28P-PWR-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "171Mpps",
+          "126Mpps"
+        ],
+        "poe_support": [
+          "支持PoE+（802.3at），单端口最大30W",
+          "支持PoE+（802.3af/at），单端口最大30W，整机PoE输出170W"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-28S-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "171Mpps",
+          "126Mpps"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-28S-PWR-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "171Mpps",
+          "126Mpps"
+        ],
+        "poe_support": [
+          "支持PoE+（802.3at），单端口最大30W",
+          "支持PoE+（802.3af/at），单端口最大30W，整机PoE输出170W"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-28ST-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "171Mpps",
+          "126Mpps"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-28ST-PWR-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "171Mpps",
+          "126Mpps"
+        ],
+        "poe_support": [
+          "PoE+",
+          "支持PoE+（802.3af/at），整机PoE输出370W"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-28TP-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "336Gbps/3.36Tbps"
+        ],
+        "forwarding_rate": [
+          "171Mpps",
+          "126Mpps"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-52P-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "432Gbps/4.32Tbps"
+        ],
+        "forwarding_rate": [
+          "207Mpps",
+          "166Mpps"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-52S-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "432Gbps/4.32Tbps"
+        ],
+        "forwarding_rate": [
+          "207Mpps",
+          "166Mpps"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-52S-PWR-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "432Gbps/4.32Tbps"
+        ],
+        "forwarding_rate": [
+          "207Mpps",
+          "166Mpps"
+        ],
+        "poe_support": [
+          "支持PoE+（802.3at），单端口最大30W",
+          "支持PoE+（802.3af/at），单端口最大30W，整机PoE输出370W"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-52ST-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "432Gbps/4.32Tbps"
+        ],
+        "forwarding_rate": [
+          "207Mpps",
+          "166Mpps"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-52ST-PWR-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "432Gbps/4.32Tbps"
+        ],
+        "forwarding_rate": [
+          "207Mpps",
+          "166Mpps"
+        ],
+        "poe_support": [
+          "PoE+",
+          "支持PoE+（802.3af/at），整机PoE输出370W"
+        ]
+      }
+    },
+    {
+      "model": "S5130S-52TP-EI",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "672Gbps/6.72Tbps",
+          "432Gbps/4.32Tbps"
+        ],
+        "forwarding_rate": [
+          "207Mpps",
+          "166Mpps"
+        ]
+      }
+    },
+    {
+      "model": "S6805-54HF",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "2.56Tbps",
+          "4.8Tbps/96Tbps"
+        ],
+        "forwarding_rate": [
+          "1600Mpps",
+          "2000Mpps"
+        ],
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6800/S6800/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6800/S6805/Home/Detail_Material_List/Specifications/"
+        ]
+      }
+    },
+    {
+      "model": "S6805-54HT",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "2.56Tbps",
+          "4.8Tbps/96Tbps"
+        ],
+        "forwarding_rate": [
+          "1600Mpps",
+          "2000Mpps"
+        ],
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6800/S6800/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6800/S6805/Home/Detail_Material_List/Specifications/"
+        ]
+      }
+    },
+    {
+      "model": "S6805-56HT-G",
+      "vendor": "H3C",
+      "changes": {
+        "switching_capacity": [
+          "1.28Tbps",
+          "4.8Tbps/96Tbps"
+        ],
+        "forwarding_rate": [
+          "2024Mpps",
+          "2000Mpps/2560Mpps"
+        ],
+        "url": [
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6800/S6800/",
+          "https://www.h3c.com/cn/Products_And_Solution/InterConnect/Products/Switches/Products/Data_Center_Switch/Access_Switch/S6800/S6805/Home/Detail_Material_List/Specifications/"
+        ]
+      }
+    },
+    {
+      "model": "RG-S5000-24GT4SFP",
+      "vendor": "锐捷",
+      "changes": {
+        "switching_capacity": [
+          "336Gbps/3.36Tbps",
+          "672Gbps/6.72Tbps"
+        ],
+        "forwarding_rate": [
+          "126Mpps",
+          "171Mpps"
+        ],
+        "url": [
+          "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s500024gt4xsp/",
+          "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s500024gt4sfp"
+        ]
+      }
+    },
+    {
+      "model": "RG-S5000-24GT4XS-P",
+      "vendor": "锐捷",
+      "changes": {
+        "switching_capacity": [
+          "336Gbps/3.36Tbps",
+          "672Gbps/6.72Tbps"
+        ],
+        "forwarding_rate": [
+          "126Mpps",
+          "171Mpps"
+        ],
+        "poe_support": [
+          "支持PoE，满载460W",
+          "支持PoE/PoE+，24个电口支持PoE+，整机最大PoE输出370W"
+        ],
+        "url": [
+          "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s500024gt4xsp/",
+          "https://www.ruijie.com.cn/cp/jh-yqw-jrjh/s500024gt4xsp"
+        ]
+      }
+    },
+    {
+      "model": "CloudEngine S8700-6",
+      "vendor": "华为",
+      "changes": {
+        "poe_support": [
+          "不支持",
+          "支持PoE/PoE++（需配套光电混合板卡；S8700-4S不支持PoE）"
+        ],
+        "expansion_slots": [
+          "6个业务槽",
+          "6个业务槽（主控含业务端口）+ 2个主控槽"
+        ],
+        "power_redundancy": [
+          "电源冗余",
+          "6个系统电源，支持冗余"
+        ],
+        "fan_redundancy": [
+          "风扇冗余",
+          "2个风扇槽"
+        ],
+        "is_hot": [
+          false,
+          true
+        ]
+      }
+    },
+    {
+      "model": "RG-S5300-12GT2SFP2XS-E",
+      "vendor": "锐捷",
+      "changes": {
+        "discontinued": [
+          true,
+          false
+        ],
+        "status": [
+          "已停产",
+          "待核实"
+        ]
+      }
+    },
+    {
+      "model": "RG-S5300-12GT2SFP2XS-P-E",
+      "vendor": "锐捷",
+      "changes": {
+        "discontinued": [
+          true,
+          false
+        ],
+        "status": [
+          "已停产",
+          "待核实"
+        ]
+      }
+    },
+    {
+      "model": "RG-S5300-24GT4SFP2XS-E",
+      "vendor": "锐捷",
+      "changes": {
+        "status": [
+          "已停产",
+          "待核实"
+        ],
+        "discontinued": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "model": "RG-S2910-10GT2SFP-UP-H",
+      "vendor": "锐捷",
+      "changes": {
+        "features": [
+          "小巧机型、PoE+供电、VSU虚拟化、三层路由、安全认证、已下架",
+          "小巧机型、PoE+供电、VSU虚拟化、三层路由、安全认证、"
+        ],
+        "status": [
+          "已停产",
+          "待核实"
+        ],
+        "discontinued": [
+          true,
+          false
+        ]
+      }
+    }
+  ],
+  "core_updated": [
+    "S5130S-10MS-UPWR-EI",
+    "S5130S-10P-EI",
+    "S5130S-16S-PWR-EI",
+    "S5130S-16S-UPWR-EI-Q",
+    "S5130S-20P-EI",
+    "S5130S-28P-EI",
+    "S5130S-28P-PWR-EI",
+    "S5130S-28S-EI",
+    "S5130S-28S-PWR-EI",
+    "S5130S-28ST-EI",
+    "S5130S-28ST-PWR-EI",
+    "S5130S-28TP-EI",
+    "S5130S-52P-EI",
+    "S5130S-52S-EI",
+    "S5130S-52S-PWR-EI",
+    "S5130S-52ST-EI",
+    "S5130S-52ST-PWR-EI",
+    "S5130S-52TP-EI",
+    "S6805-54HF",
+    "S6805-54HT",
+    "S6805-56HT-G",
+    "RG-S5000-24GT4SFP",
+    "RG-S5000-24GT4XS-P"
+  ],
+  "status_reviewed": [
+    "RG-S5300-12GT2SFP2XS-E",
+    "RG-S5300-12GT2SFP2XS-P-E",
+    "RG-S5300-24GT4SFP2XS-E",
+    "RG-S2910-10GT2SFP-UP-H"
+  ],
+  "url_repaired": [],
+  "checked_series": [
+    "华为 CloudEngine S8700",
+    "华为 CloudEngine S5735R-L-V2",
+    "华为 CloudEngine S12700H",
+    "华为 CloudEngine CE16800-X8",
+    "华为 CloudEngine CE6881",
+    "华为 CloudEngine S5735-L-V2",
+    "H3C S10500X-G",
+    "H3C S5130S-EI",
+    "H3C S6805",
+    "H3C S5000PV6-EI",
+    "H3C S6520X-EI-G",
+    "H3C S5560S-EI",
+    "H3C S6850",
+    "锐捷 RG-N18010-E",
+    "锐捷 RG-S5000",
+    "锐捷 RG-SF2920U",
+    "锐捷 RG-S5300-E",
+    "锐捷 RG-S2910-UP-H",
+    "锐捷 RG-S2952G-E V3"
+  ],
+  "notes": [
+    "pending原8款：7款真实缺库全部补录；RG-S2952G-E-V3已在库，库内写法为RG-S2952G-E V3，不重复新增。",
+    "另补录同页明确缺失的RG-S5000-24GT4XS、RG-S5000-24GT4SFP-P两款。",
+    "4款核心框式CE16800-X8、CloudEngine S12700H-8、S10508X-G、RG-N18010-E核心参数与中文官网一致，未改数值。",
+    "4款争议停产型号均无官方停售/停产/EOL公告，全部恢复待核实并写data_note，历史参数保留。",
+    "S5130S-28MP-EI、S28MP-HPWR-EI、S52MP-EI未出现在本轮S5130S-EI规格表中，未擅自套用同系列数值，留待后续独立页核验。",
+    "热门标签新增CloudEngine S8700-6（近期中标记录多次出现）；其余沿用；新品无新的Release Date证据，保持原8款；锐捷标签全空。"
+  ]
+}
